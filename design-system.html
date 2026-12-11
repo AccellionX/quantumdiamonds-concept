@@ -1,0 +1,436 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Design system — QuantumDiamonds concept</title>
+    <meta
+      name="description"
+      content="Design tokens, components and marketing mockups for the QuantumDiamonds AccellionX concept."
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="concept-banner">Concept for QuantumDiamonds by AccellionX</div>
+
+    <header class="site-header">
+      <div class="container site-header__inner">
+        <a class="logo" href="index.html">Quantum<span>Diamonds</span></a>
+
+        <nav class="nav" data-nav aria-label="Primary">
+          <a class="nav__link" href="index.html#products" data-i18n="nav.product">Product</a>
+          <a class="nav__link" href="index.html#applications" data-i18n="nav.applications"
+            >Applications</a
+          >
+          <a class="nav__link" href="index.html#publications" data-i18n="nav.publications"
+            >Publications</a
+          >
+          <a class="nav__link" href="index.html#about" data-i18n="nav.about">About</a>
+          <a class="nav__link" href="index.html#newsroom" data-i18n="nav.newsroom">Newsroom</a>
+          <a class="nav__link" href="index.html#careers" data-i18n="nav.careers">Careers</a>
+          <a class="nav__link" href="index.html#contact" data-i18n="nav.contact">Contact</a>
+        </nav>
+
+        <div class="header-actions">
+          <div class="lang-switcher">
+            <button
+              class="lang-switcher__btn"
+              type="button"
+              data-lang-toggle
+              aria-haspopup="listbox"
+              aria-label="Language"
+            >
+              <span data-lang-current>EN</span>
+            </button>
+            <div class="lang-switcher__menu" data-lang-menu role="listbox">
+              <button class="lang-switcher__option" type="button" data-lang="en" role="option">EN</button>
+              <button class="lang-switcher__option" type="button" data-lang="ko" role="option">KO</button>
+              <button class="lang-switcher__option" type="button" data-lang="ja" role="option">JA</button>
+              <button class="lang-switcher__option" type="button" data-lang="zh-TW" role="option">
+                繁體中文
+              </button>
+            </div>
+          </div>
+          <a class="btn btn--ghost btn--sm" href="portal-login.html" data-i18n="nav.login"
+            >Customer login</a
+          >
+          <button class="nav-toggle" type="button" data-nav-toggle aria-label="Open menu">
+            <span></span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main class="ds-page">
+      <section class="section section--tight">
+        <div class="container">
+          <header class="section__header">
+            <span class="section__eyebrow">AccellionX</span>
+            <h1 class="section__title">Design system</h1>
+            <p class="section__lead">
+              Tokens and components for the QuantumDiamonds concept site. Built for a clean handoff
+              to Webflow.
+            </p>
+          </header>
+
+          <p class="ds-note">
+            Change the variables in styles.css and the whole site and templates re-skin.
+          </p>
+
+          <!-- Colours -->
+          <div class="ds-block">
+            <h2 class="ds-block__title">Colour palette</h2>
+            <div class="swatch-grid">
+              <div class="swatch">
+                <div class="swatch__chip" style="background: var(--color-bg)"></div>
+                <div class="swatch__meta">
+                  <div class="swatch__name">Background</div>
+                  <div class="swatch__value">--color-bg</div>
+                </div>
+              </div>
+              <div class="swatch">
+                <div class="swatch__chip" style="background: var(--color-bg-elevated)"></div>
+                <div class="swatch__meta">
+                  <div class="swatch__name">Elevated</div>
+                  <div class="swatch__value">--color-bg-elevated</div>
+                </div>
+              </div>
+              <div class="swatch">
+                <div class="swatch__chip" style="background: var(--color-bg-surface)"></div>
+                <div class="swatch__meta">
+                  <div class="swatch__name">Surface</div>
+                  <div class="swatch__value">--color-bg-surface</div>
+                </div>
+              </div>
+              <div class="swatch">
+                <div class="swatch__chip" style="background: var(--color-bg-muted)"></div>
+                <div class="swatch__meta">
+                  <div class="swatch__name">Muted</div>
+                  <div class="swatch__value">--color-bg-muted</div>
+                </div>
+              </div>
+              <div class="swatch">
+                <div class="swatch__chip" style="background: var(--color-text)"></div>
+                <div class="swatch__meta">
+                  <div class="swatch__name">Text</div>
+                  <div class="swatch__value">--color-text</div>
+                </div>
+              </div>
+              <div class="swatch">
+                <div class="swatch__chip" style="background: var(--color-text-muted)"></div>
+                <div class="swatch__meta">
+                  <div class="swatch__name">Text muted</div>
+                  <div class="swatch__value">--color-text-muted</div>
+                </div>
+              </div>
+              <div class="swatch">
+                <div class="swatch__chip" style="background: var(--color-accent)"></div>
+                <div class="swatch__meta">
+                  <div class="swatch__name">Accent</div>
+                  <div class="swatch__value">--color-accent</div>
+                </div>
+              </div>
+              <div class="swatch">
+                <div class="swatch__chip" style="background: var(--color-accent-hover)"></div>
+                <div class="swatch__meta">
+                  <div class="swatch__name">Accent hover</div>
+                  <div class="swatch__value">--color-accent-hover</div>
+                </div>
+              </div>
+              <div class="swatch">
+                <div class="swatch__chip" style="background: var(--color-success)"></div>
+                <div class="swatch__meta">
+                  <div class="swatch__name">Success</div>
+                  <div class="swatch__value">--color-success</div>
+                </div>
+              </div>
+              <div class="swatch">
+                <div class="swatch__chip" style="background: var(--color-danger)"></div>
+                <div class="swatch__meta">
+                  <div class="swatch__name">Danger</div>
+                  <div class="swatch__value">--color-danger</div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Type -->
+          <div class="ds-block">
+            <h2 class="ds-block__title">Type scale</h2>
+            <div class="type-scale">
+              <div class="type-row">
+                <span class="type-row__label">--text-5xl</span>
+                <span style="font-size: var(--text-5xl); font-weight: var(--font-bold); letter-spacing: var(--tracking-tight); line-height: var(--leading-tight)"
+                  >See inside the chip</span
+                >
+              </div>
+              <div class="type-row">
+                <span class="type-row__label">--text-4xl</span>
+                <span style="font-size: var(--text-4xl); font-weight: var(--font-bold); letter-spacing: var(--tracking-tight); line-height: var(--leading-tight)"
+                  >Section heading</span
+                >
+              </div>
+              <div class="type-row">
+                <span class="type-row__label">--text-3xl</span>
+                <span style="font-size: var(--text-3xl); font-weight: var(--font-bold)"
+                  >Subsection</span
+                >
+              </div>
+              <div class="type-row">
+                <span class="type-row__label">--text-2xl</span>
+                <span style="font-size: var(--text-2xl); font-weight: var(--font-semibold)"
+                  >Card title large</span
+                >
+              </div>
+              <div class="type-row">
+                <span class="type-row__label">--text-xl</span>
+                <span style="font-size: var(--text-xl); font-weight: var(--font-semibold)"
+                  >Card title</span
+                >
+              </div>
+              <div class="type-row">
+                <span class="type-row__label">--text-lg</span>
+                <span style="font-size: var(--text-lg); color: var(--color-text-muted)"
+                  >Lead paragraph and supporting copy.</span
+                >
+              </div>
+              <div class="type-row">
+                <span class="type-row__label">--text-base</span>
+                <span style="font-size: var(--text-base)">Body text for descriptions and forms.</span>
+              </div>
+              <div class="type-row">
+                <span class="type-row__label">--text-sm</span>
+                <span style="font-size: var(--text-sm); color: var(--color-text-muted)"
+                  >Secondary body, navigation, buttons.</span
+                >
+              </div>
+              <div class="type-row">
+                <span class="type-row__label">--text-xs</span>
+                <span
+                  style="
+                    font-size: var(--text-xs);
+                    font-weight: var(--font-semibold);
+                    letter-spacing: var(--tracking-wide);
+                    text-transform: uppercase;
+                    color: var(--color-accent);
+                  "
+                  >Eyebrow / tag label</span
+                >
+              </div>
+            </div>
+          </div>
+
+          <!-- Buttons -->
+          <div class="ds-block">
+            <h2 class="ds-block__title">Buttons</h2>
+            <div class="ds-components">
+              <button class="btn btn--primary" type="button">Primary</button>
+              <button class="btn btn--secondary" type="button">Secondary</button>
+              <button class="btn btn--ghost" type="button">Ghost</button>
+              <button class="btn btn--primary btn--sm" type="button">Small primary</button>
+              <button class="btn btn--secondary btn--sm" type="button">Small secondary</button>
+            </div>
+          </div>
+
+          <!-- Cards -->
+          <div class="ds-block">
+            <h2 class="ds-block__title">Cards</h2>
+            <div class="grid grid--3">
+              <article class="card">
+                <span class="card__tag">Tag</span>
+                <h3 class="card__title">Product card</h3>
+                <p class="card__body">
+                  Elevated surface with border. Used for products, publications and applications.
+                </p>
+                <a class="card__link" href="#">Read</a>
+              </article>
+              <article class="card">
+                <span class="card__tag card__tag--muted">In development</span>
+                <h3 class="card__title">Muted tag</h3>
+                <p class="card__body">Muted tags signal status without competing with the accent.</p>
+              </article>
+              <article class="card pdf-card">
+                <div class="pdf-card__icon" aria-hidden="true">PDF</div>
+                <h3 class="card__title" style="font-size: var(--text-base)">Portal PDF card</h3>
+                <p class="card__body" style="margin-bottom: 0">Downloadable resource pattern.</p>
+                <a class="btn btn--secondary btn--sm" href="#">Download</a>
+              </article>
+            </div>
+          </div>
+
+          <!-- Forms -->
+          <div class="ds-block">
+            <h2 class="ds-block__title">Form fields</h2>
+            <form class="form ds-form-demo" action="#" onsubmit="return false;">
+              <div class="form-field">
+                <label for="ds-name">Name</label>
+                <input id="ds-name" type="text" placeholder="Jane Doe" />
+              </div>
+              <div class="form-field">
+                <label for="ds-email">Email</label>
+                <input id="ds-email" type="email" placeholder="jane@company.com" />
+              </div>
+              <div class="form-field">
+                <label for="ds-interest">Interest</label>
+                <select id="ds-interest">
+                  <option>Quote</option>
+                  <option>Demo</option>
+                  <option>Partnership</option>
+                </select>
+              </div>
+              <div class="form-field">
+                <label for="ds-message">Message</label>
+                <textarea id="ds-message" placeholder="Optional notes"></textarea>
+              </div>
+            </form>
+          </div>
+
+          <!-- Spacing & radius -->
+          <div class="ds-block">
+            <h2 class="ds-block__title">Spacing &amp; radius</h2>
+            <div class="grid grid--2">
+              <div class="card">
+                <h3 class="card__title" style="font-size: var(--text-base)">Spacing scale</h3>
+                <p class="card__body" style="margin-bottom: var(--space-4)">
+                  --space-1 through --space-32 (0.25rem → 8rem)
+                </p>
+                <div style="display: flex; align-items: flex-end; gap: 4px; height: 64px">
+                  <div style="width: 12px; height: var(--space-2); background: var(--color-accent)" title="2"></div>
+                  <div style="width: 12px; height: var(--space-4); background: var(--color-accent)" title="4"></div>
+                  <div style="width: 12px; height: var(--space-6); background: var(--color-accent)" title="6"></div>
+                  <div style="width: 12px; height: var(--space-8); background: var(--color-accent)" title="8"></div>
+                  <div style="width: 12px; height: var(--space-12); background: var(--color-accent)" title="12"></div>
+                  <div style="width: 12px; height: var(--space-16); background: var(--color-accent)" title="16"></div>
+                </div>
+              </div>
+              <div class="card">
+                <h3 class="card__title" style="font-size: var(--text-base)">Radius</h3>
+                <div class="ds-components" style="margin-top: var(--space-4)">
+                  <div
+                    style="
+                      width: 56px;
+                      height: 56px;
+                      background: var(--color-accent-muted);
+                      border: 1px solid var(--color-accent-border);
+                      border-radius: var(--radius-sm);
+                    "
+                    title="sm"
+                  ></div>
+                  <div
+                    style="
+                      width: 56px;
+                      height: 56px;
+                      background: var(--color-accent-muted);
+                      border: 1px solid var(--color-accent-border);
+                      border-radius: var(--radius-md);
+                    "
+                    title="md"
+                  ></div>
+                  <div
+                    style="
+                      width: 56px;
+                      height: 56px;
+                      background: var(--color-accent-muted);
+                      border: 1px solid var(--color-accent-border);
+                      border-radius: var(--radius-lg);
+                    "
+                    title="lg"
+                  ></div>
+                  <div
+                    style="
+                      width: 56px;
+                      height: 56px;
+                      background: var(--color-accent-muted);
+                      border: 1px solid var(--color-accent-border);
+                      border-radius: var(--radius-xl);
+                    "
+                    title="xl"
+                  ></div>
+                </div>
+                <p class="card__body" style="margin-top: var(--space-4); margin-bottom: 0">
+                  sm · md · lg · xl
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Mockups -->
+          <div class="ds-block">
+            <h2 class="ds-block__title">Marketing templates</h2>
+            <div class="mockups">
+              <div class="mockup">
+                <div class="mockup__label">LinkedIn post · 1200 × 627</div>
+                <div class="mockup__frame">
+                  <div class="mockup-linkedin" role="img" aria-label="LinkedIn post graphic mockup">
+                    <div class="mockup-linkedin__brand">QuantumDiamonds</div>
+                    <div class="mockup-linkedin__title">
+                      See inside the chip. Localize defects with quantum sensing.
+                    </div>
+                    <div class="mockup-linkedin__url">qd-st.com</div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="mockup">
+                <div class="mockup__label">Slide title · 16:9</div>
+                <div class="mockup__frame">
+                  <div class="mockup-slide" role="img" aria-label="Presentation slide title mockup">
+                    <div class="mockup-slide__eyebrow">Investor update · Q3 2026</div>
+                    <div class="mockup-slide__title">Scaling quantum inspection for every fab</div>
+                    <div class="mockup-slide__sub">
+                      From In-Lab FA systems to wafer-level In-Line inspection.
+                    </div>
+                    <div class="mockup-slide__footer">
+                      <span>QuantumDiamonds</span>
+                      <span>Confidential</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="mockup">
+                <div class="mockup__label">PDF application note cover · A4</div>
+                <div class="mockup__frame">
+                  <div
+                    class="mockup-pdf"
+                    role="img"
+                    aria-label="PDF application note cover page mockup"
+                  >
+                    <div class="mockup-pdf__doc-type">Application note · AN-012</div>
+                    <div class="mockup-pdf__title">
+                      Localizing shorts in advanced packaging with NV magnetometry
+                    </div>
+                    <div class="mockup-pdf__desc">
+                      A practical workflow for opaque package inspection using the QuantumDiamonds
+                      In-Lab system.
+                    </div>
+                    <div class="mockup-pdf__brand">Quantum<span>Diamonds</span></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container site-footer__inner">
+        <p class="site-footer__brand" data-i18n="footer.brand">
+          © QuantumDiamonds — Concept by AccellionX
+        </p>
+        <nav class="site-footer__links" aria-label="Footer">
+          <a href="index.html">Home</a>
+          <a href="#" data-i18n="footer.imprint">Imprint</a>
+          <a href="#" data-i18n="footer.privacy">Privacy</a>
+          <a href="https://www.linkedin.com/" data-i18n="footer.linkedin" rel="noopener noreferrer"
+            >LinkedIn</a
+          >
+        </nav>
+      </div>
+    </footer>
+
+    <script src="translations.js"></script>
+    <script src="main.js"></script>
+  </body>
+</html>

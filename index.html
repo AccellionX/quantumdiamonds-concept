@@ -1,0 +1,432 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>QuantumDiamonds — Quantum sensing for semiconductor failure analysis</title>
+    <meta
+      name="description"
+      content="Localize semiconductor defects with diamond quantum sensors. Non-destructive magnetic field imaging for failure analysis labs and fabs."
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="concept-banner">Concept for QuantumDiamonds by AccellionX</div>
+
+    <header class="site-header">
+      <div class="container site-header__inner">
+        <a class="logo" href="index.html">Quantum<span>Diamonds</span></a>
+
+        <nav class="nav" data-nav aria-label="Primary">
+          <a class="nav__link" href="#products" data-i18n="nav.product">Product</a>
+          <a class="nav__link" href="#applications" data-i18n="nav.applications">Applications</a>
+          <a class="nav__link" href="#publications" data-i18n="nav.publications">Publications</a>
+          <a class="nav__link" href="#about" data-i18n="nav.about">About</a>
+          <a class="nav__link" href="#newsroom" data-i18n="nav.newsroom">Newsroom</a>
+          <a class="nav__link" href="#careers" data-i18n="nav.careers">Careers</a>
+          <a class="nav__link" href="#contact" data-i18n="nav.contact">Contact</a>
+        </nav>
+
+        <div class="header-actions">
+          <div class="lang-switcher">
+            <button
+              class="lang-switcher__btn"
+              type="button"
+              data-lang-toggle
+              aria-haspopup="listbox"
+              aria-label="Language"
+            >
+              <span data-lang-current>EN</span>
+            </button>
+            <div class="lang-switcher__menu" data-lang-menu role="listbox">
+              <button class="lang-switcher__option" type="button" data-lang="en" role="option">EN</button>
+              <button class="lang-switcher__option" type="button" data-lang="ko" role="option">KO</button>
+              <button class="lang-switcher__option" type="button" data-lang="ja" role="option">JA</button>
+              <button class="lang-switcher__option" type="button" data-lang="zh-TW" role="option">
+                繁體中文
+              </button>
+            </div>
+          </div>
+          <a class="btn btn--ghost btn--sm" href="portal-login.html" data-i18n="nav.login">Customer login</a>
+          <button class="nav-toggle" type="button" data-nav-toggle aria-label="Open menu">
+            <span></span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <!-- 1. Hero -->
+      <section class="hero" id="top" aria-labelledby="hero-title">
+        <canvas class="hero__canvas" id="hero-canvas" aria-hidden="true"></canvas>
+        <div class="hero__glow" aria-hidden="true"></div>
+        <div class="container hero__content">
+          <h1 class="hero__title" id="hero-title" data-i18n="hero.title">
+            See inside the chip. Localize semiconductor defects with quantum sensing.
+          </h1>
+          <p class="hero__subtext" data-i18n="hero.subtext">
+            Non-destructive magnetic field imaging with diamond quantum sensors — pinpoint current
+            paths and failure sites at nanoscale resolution.
+          </p>
+          <div class="btn-group">
+            <a class="btn btn--primary" href="#contact-quote" data-i18n="hero.cta.quote">Request a quote</a>
+            <a class="btn btn--secondary" href="#contact-demo" data-i18n="hero.cta.demo"
+              >Book an onsite demo</a
+            >
+          </div>
+        </div>
+      </section>
+
+      <!-- 2. Proof bar -->
+      <aside class="proof-bar" aria-label="Social proof">
+        <div class="container proof-bar__inner">
+          <p class="proof-bar__item">
+            <strong data-i18n="proof.chipmakers"
+              >Engaged with 9 of the world's 10 largest chipmakers</strong
+            >
+          </p>
+          <div class="proof-bar__divider" aria-hidden="true"></div>
+          <p class="proof-bar__item" data-i18n="proof.locations">
+            Systems installed in Munich, Sunnyvale and Hsinchu
+          </p>
+        </div>
+      </aside>
+
+      <!-- 3. How it works -->
+      <section class="section" id="about" aria-labelledby="how-title">
+        <div class="container">
+          <header class="section__header">
+            <span class="section__eyebrow" data-i18n="how.eyebrow">Process</span>
+            <h2 class="section__title" id="how-title" data-i18n="how.title">How it works</h2>
+            <p class="section__lead" data-i18n="how.lead">
+              Three steps from mounted device to localized fault — without destructive deprocessing.
+            </p>
+          </header>
+          <ol class="steps">
+            <li class="step">
+              <h3 class="step__title" data-i18n="how.step1.title">Place the chip</h3>
+              <p class="step__body" data-i18n="how.step1.body">
+                Mount the device under test. No special sample preparation or vacuum chamber
+                required.
+              </p>
+            </li>
+            <li class="step">
+              <h3 class="step__title" data-i18n="how.step2.title">Image the magnetic field</h3>
+              <p class="step__body" data-i18n="how.step2.body">
+                Diamond quantum sensors map current-induced magnetic fields across the die with
+                nanoscale precision.
+              </p>
+            </li>
+            <li class="step">
+              <h3 class="step__title" data-i18n="how.step3.title">Localize the fault</h3>
+              <p class="step__body" data-i18n="how.step3.body">
+                Software reconstructs current paths and highlights anomalous signatures that mark
+                the defect.
+              </p>
+            </li>
+          </ol>
+        </div>
+      </section>
+
+      <!-- 4. Products -->
+      <section class="section section--tight" id="products" aria-labelledby="products-title">
+        <div class="container">
+          <header class="section__header">
+            <span class="section__eyebrow" data-i18n="products.eyebrow">Systems</span>
+            <h2 class="section__title" id="products-title" data-i18n="products.title">Products</h2>
+            <p class="section__lead" data-i18n="products.lead">
+              Quantum sensing instruments engineered for semiconductor failure analysis labs and
+              fabs.
+            </p>
+          </header>
+          <div class="grid grid--2">
+            <article class="card product-card">
+              <span class="card__tag" data-i18n="products.inlab.tag">Commercially available</span>
+              <h3 class="card__title" data-i18n="products.inlab.title">In-Lab</h3>
+              <p class="card__body" data-i18n="products.inlab.body">
+                Benchtop quantum magnetometry for package and die-level failure analysis.
+                Production-ready for FA labs.
+              </p>
+              <div class="product-card__footer">
+                <a class="btn btn--secondary btn--sm" href="#publications" data-i18n="products.inlab.cta"
+                  >Download brochure</a
+                >
+              </div>
+            </article>
+            <article class="card product-card">
+              <span class="card__tag card__tag--muted" data-i18n="products.inline.tag"
+                >In development</span
+              >
+              <h3 class="card__title" data-i18n="products.inline.title">In-Line</h3>
+              <p class="card__body" data-i18n="products.inline.body">
+                Wafer-level fab inspection for high-volume manufacturing. Quantum sensing at
+                production throughput.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- 5. Applications -->
+      <section class="section" id="applications" aria-labelledby="apps-title">
+        <div class="container">
+          <header class="section__header">
+            <span class="section__eyebrow" data-i18n="apps.eyebrow">Use cases</span>
+            <h2 class="section__title" id="apps-title" data-i18n="apps.title">Applications</h2>
+            <p class="section__lead" data-i18n="apps.lead">
+              From advanced packaging to power devices — one sensing platform across critical FA
+              workflows.
+            </p>
+          </header>
+          <div class="grid grid--4">
+            <article class="card app-card">
+              <div class="app-card__icon" aria-hidden="true">
+                <svg viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <rect x="6" y="6" width="28" height="28" rx="2" stroke="currentColor" stroke-width="1.5" />
+                  <path d="M14 20h12M20 14v12" stroke="currentColor" stroke-width="1.5" />
+                </svg>
+              </div>
+              <h3 class="card__title" data-i18n="apps.fa.title">Failure analysis</h3>
+              <p class="card__body" data-i18n="apps.fa.body">
+                Localize shorts, opens and leakage paths without destructive cross-sectioning.
+              </p>
+            </article>
+            <article class="card app-card">
+              <div class="app-card__icon" aria-hidden="true">
+                <svg viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <rect x="8" y="10" width="24" height="6" rx="1" stroke="currentColor" stroke-width="1.5" />
+                  <rect x="8" y="18" width="24" height="6" rx="1" stroke="currentColor" stroke-width="1.5" />
+                  <rect x="8" y="26" width="24" height="6" rx="1" stroke="currentColor" stroke-width="1.5" />
+                </svg>
+              </div>
+              <h3 class="card__title" data-i18n="apps.packaging.title">Advanced packaging</h3>
+              <p class="card__body" data-i18n="apps.packaging.body">
+                Inspect 2.5D/3D stacks, TSVs and interconnects through opaque layers.
+              </p>
+            </article>
+            <article class="card app-card">
+              <div class="app-card__icon" aria-hidden="true">
+                <svg viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <path
+                    d="M8 28L20 8l12 20H8z"
+                    stroke="currentColor"
+                    stroke-width="1.5"
+                    stroke-linejoin="round"
+                  />
+                  <circle cx="20" cy="22" r="2" fill="currentColor" />
+                </svg>
+              </div>
+              <h3 class="card__title" data-i18n="apps.power.title">Power devices</h3>
+              <p class="card__body" data-i18n="apps.power.body">
+                Map current density in SiC, GaN and high-voltage structures under load.
+              </p>
+            </article>
+            <article class="card app-card">
+              <div class="app-card__icon" aria-hidden="true">
+                <svg viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <circle cx="20" cy="20" r="10" stroke="currentColor" stroke-width="1.5" />
+                  <path d="M20 12v8l5 3" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" />
+                </svg>
+              </div>
+              <h3 class="card__title" data-i18n="apps.rd.title">R&amp;D</h3>
+              <p class="card__body" data-i18n="apps.rd.body">
+                Characterize novel architectures and validate design-for-test strategies.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- 6. Publications -->
+      <section class="section section--tight" id="publications" aria-labelledby="pubs-title">
+        <div class="container">
+          <header class="section__header">
+            <span class="section__eyebrow" data-i18n="pubs.eyebrow">Resources</span>
+            <h2 class="section__title" id="pubs-title" data-i18n="pubs.title">
+              Publications and application notes
+            </h2>
+            <p class="section__lead" data-i18n="pubs.lead">
+              Technical papers and notes from our applications team.
+            </p>
+          </header>
+          <div class="grid grid--3">
+            <article class="card">
+              <span class="card__tag">Application note</span>
+              <p class="card__meta">March 2026</p>
+              <h3 class="card__title">Localizing shorts in advanced packaging with NV magnetometry</h3>
+              <a class="card__link" href="#" data-i18n="pubs.read">Read</a>
+            </article>
+            <article class="card">
+              <span class="card__tag">White paper</span>
+              <p class="card__meta">January 2026</p>
+              <h3 class="card__title">
+                Quantum sensing vs. traditional FA: a comparative workflow study
+              </h3>
+              <a class="card__link" href="#" data-i18n="pubs.read">Read</a>
+            </article>
+            <article class="card">
+              <span class="card__tag">Application note</span>
+              <p class="card__meta">November 2025</p>
+              <h3 class="card__title">Current density mapping in SiC power MOSFETs under load</h3>
+              <a class="card__link" href="#" data-i18n="pubs.read">Read</a>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- 7. Newsroom -->
+      <section class="section" id="newsroom" aria-labelledby="news-title">
+        <div class="container">
+          <header class="section__header">
+            <span class="section__eyebrow" data-i18n="news.eyebrow">Company</span>
+            <h2 class="section__title" id="news-title" data-i18n="news.title">Newsroom</h2>
+            <p class="section__lead" data-i18n="news.lead">
+              Latest announcements from QuantumDiamonds.
+            </p>
+          </header>
+          <div class="grid grid--3">
+            <article class="card">
+              <p class="card__meta">July 2026</p>
+              <h3 class="card__title">
+                QuantumDiamonds raises €91M to scale quantum-based chip inspection
+              </h3>
+              <p class="card__body">
+                Series B funding accelerates In-Line development and expands global applications
+                support across Asia and North America.
+              </p>
+              <a class="card__link" href="#">Read more</a>
+            </article>
+            <article class="card">
+              <p class="card__meta">April 2026</p>
+              <h3 class="card__title">Hsinchu applications lab opens for Taiwanese customers</h3>
+              <p class="card__body">
+                On-site demos and sample evaluation now available at our new Taiwan facility.
+              </p>
+              <a class="card__link" href="#">Read more</a>
+            </article>
+            <article class="card">
+              <p class="card__meta">December 2025</p>
+              <h3 class="card__title">In-Lab system ships to first US semiconductor customer</h3>
+              <p class="card__body">
+                Sunnyvale installation marks QuantumDiamonds' first commercial deployment in North
+                America.
+              </p>
+              <a class="card__link" href="#">Read more</a>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- 8. Careers strip -->
+      <section class="careers-strip section--tight" id="careers" aria-labelledby="careers-title">
+        <div class="container careers-strip__inner">
+          <div>
+            <h2 class="careers-strip__title" id="careers-title" data-i18n="careers.title">
+              We're doubling our engineering team
+            </h2>
+            <p class="careers-strip__body" data-i18n="careers.body">
+              Join us in Munich to build the next generation of quantum sensing instruments.
+            </p>
+          </div>
+          <a class="btn btn--primary" href="#contact" data-i18n="careers.cta">View open roles</a>
+        </div>
+      </section>
+
+      <!-- 9. Contact -->
+      <section class="section" id="contact" aria-labelledby="contact-title">
+        <div class="container contact">
+          <div>
+            <span class="section__eyebrow" data-i18n="contact.eyebrow">Get in touch</span>
+            <h2 class="section__title" id="contact-title" data-i18n="contact.title">Contact</h2>
+            <p class="section__lead" data-i18n="contact.lead">
+              Tell us about your failure analysis challenge. Our applications team will respond
+              within one business day.
+            </p>
+            <p class="text-muted" style="margin-top: var(--space-6); font-size: var(--text-sm)">
+              QuantumDiamonds GmbH<br />
+              Munich, Germany<br />
+              <a href="https://qd-st.com">qd-st.com</a>
+            </p>
+          </div>
+          <div class="contact__form-wrap" id="contact-quote">
+            <form class="form" id="contact-form" action="#" method="post">
+              <div class="form-field">
+                <label for="contact-name" data-i18n="contact.name">Name</label>
+                <input id="contact-name" name="name" type="text" required autocomplete="name" />
+              </div>
+              <div class="form-field">
+                <label for="contact-company" data-i18n="contact.company">Company</label>
+                <input
+                  id="contact-company"
+                  name="company"
+                  type="text"
+                  required
+                  autocomplete="organization"
+                />
+              </div>
+              <div class="form-field">
+                <label for="contact-email" data-i18n="contact.email">Email</label>
+                <input
+                  id="contact-email"
+                  name="email"
+                  type="email"
+                  required
+                  autocomplete="email"
+                />
+              </div>
+              <div class="form-field" id="contact-demo">
+                <label for="contact-interest" data-i18n="contact.interest">Interest</label>
+                <select id="contact-interest" name="interest" required>
+                  <option value="quote" data-i18n-option="contact.interest.quote">Quote</option>
+                  <option value="demo" data-i18n-option="contact.interest.demo">Demo</option>
+                  <option value="partnership" data-i18n-option="contact.interest.partnership">
+                    Partnership
+                  </option>
+                </select>
+              </div>
+              <button class="btn btn--primary btn--block" type="submit" data-i18n="contact.submit">
+                Send message
+              </button>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container site-footer__inner">
+        <p class="site-footer__brand" data-i18n="footer.brand">
+          © QuantumDiamonds — Concept by AccellionX
+        </p>
+        <nav class="site-footer__links" aria-label="Footer">
+          <a href="#" data-i18n="footer.imprint">Imprint</a>
+          <a href="#" data-i18n="footer.privacy">Privacy</a>
+          <a href="https://www.linkedin.com/" data-i18n="footer.linkedin" rel="noopener noreferrer"
+            >LinkedIn</a
+          >
+          <a href="design-system.html">Design system</a>
+        </nav>
+      </div>
+    </footer>
+
+    <script src="translations.js"></script>
+    <script src="main.js"></script>
+    <script>
+      /* Deep-link hero CTAs to different contact intents */
+      (function () {
+        var interest = document.getElementById("contact-interest");
+        if (!interest) return;
+        document.querySelectorAll('a[href="#contact-quote"]').forEach(function (a) {
+          a.addEventListener("click", function () {
+            interest.value = "quote";
+          });
+        });
+        document.querySelectorAll('a[href="#contact-demo"]').forEach(function (a) {
+          a.addEventListener("click", function () {
+            interest.value = "demo";
+          });
+        });
+      })();
+    </script>
+  </body>
+</html>
