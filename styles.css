@@ -1508,6 +1508,20 @@ button {
     flex-wrap: wrap;
   }
 
+  /* Expand language options inline so the menu is not clipped/off-screen */
+  .lang-switcher {
+    flex: 1 1 auto;
+    min-width: 0;
+  }
+
+  .lang-switcher__menu {
+    position: static;
+    min-width: 0;
+    width: 100%;
+    margin-top: var(--space-2);
+    box-shadow: none;
+  }
+
   .nav-toggle {
     display: flex;
   }
