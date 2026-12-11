@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Publication | QuantumDiamonds</title>
+    <meta name="description" content="Publication detail placeholder for the QuantumDiamonds concept site." />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <aside class="concept-banner">Concept for QuantumDiamonds by AccellionX</aside>
+
+    <header class="site-header">
+      <div class="container site-header__inner">
+        <a class="logo" href="index.html">Quantum<span>Diamonds</span></a>
+        <button
+          class="nav-toggle"
+          type="button"
+          data-nav-toggle
+          aria-expanded="false"
+          data-i18n-aria="nav.menu"
+          aria-label="Open menu"
+        >
+          <span></span>
+        </button>
+        <nav class="nav" data-nav aria-label="Primary">
+                    <a class="nav__link" href="index.html#products" data-i18n="nav.product">Product</a>
+          <a class="nav__link" href="index.html#applications" data-i18n="nav.applications">Applications</a>
+          <a class="nav__link" href="index.html#publications" data-i18n="nav.publications">Publications</a>
+          <a class="nav__link" href="index.html#about" data-i18n="nav.about">About</a>
+          <a class="nav__link" href="index.html#newsroom" data-i18n="nav.newsroom">Newsroom</a>
+          <a class="nav__link" href="index.html#careers" data-i18n="nav.careers">Careers</a>
+          <a class="nav__link" href="index.html#contact" data-i18n="nav.contact">Contact</a>
+          <div class="nav__tools">
+            <div class="lang-switcher">
+              <button
+                class="lang-switcher__btn"
+                type="button"
+                data-lang-toggle
+                aria-haspopup="listbox"
+                aria-expanded="false"
+                data-i18n-aria="nav.language"
+                aria-label="Language"
+              >
+                <span data-lang-current>EN</span>
+              </button>
+              <div class="lang-switcher__menu" data-lang-menu role="listbox">
+                <button class="lang-switcher__option" type="button" data-lang="en" role="option">EN</button>
+                <button class="lang-switcher__option" type="button" data-lang="ko" role="option">KO</button>
+                <button class="lang-switcher__option" type="button" data-lang="ja" role="option">JA</button>
+                <button class="lang-switcher__option" type="button" data-lang="zh-TW" role="option">繁體中文</button>
+              </div>
+            </div>
+            <a class="btn btn--ghost btn--sm" href="portal-login.html" data-i18n="nav.login">Customer login</a>
+          </div>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main" class="section">
+      <div class="container" style="max-width: 720px">
+        <p class="card__meta" id="pub-meta">Application note | March 2026</p>
+        <h1 class="section__title" id="pub-title">Localizing shorts in advanced packaging with NV magnetometry</h1>
+        <p class="section__lead" id="pub-lead" style="margin-bottom: var(--space-8)">
+          Placeholder publication page for the AccellionX concept demo. Full PDF content would appear
+          here for customers and prospects.
+        </p>
+        <p class="text-muted" style="margin-bottom: var(--space-8)">
+          Diamond quantum sensors map current-induced magnetic fields through opaque packaging layers,
+          helping failure analysis teams localize shorts without destructive deprocessing. This note
+          outlines a practical In-Lab workflow from sample mount to reconstructed current paths.
+        </p>
+        <div class="btn-group">
+          <a class="btn btn--primary" href="files/placeholder.pdf" download>Download PDF</a>
+          <a class="btn btn--secondary" href="index.html#publications">Back to publications</a>
+        </div>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container site-footer__inner">
+        <p class="site-footer__brand" data-i18n="footer.brand">© QuantumDiamonds | Concept by AccellionX</p>
+        <nav class="site-footer__links" aria-label="Footer">
+          <a href="imprint.html" data-i18n="footer.imprint">Imprint</a>
+          <a href="privacy.html" data-i18n="footer.privacy">Privacy</a>
+          <a
+            href="https://www.linkedin.com/company/quantumdiamonds/"
+            data-i18n="footer.linkedin"
+            rel="noopener noreferrer"
+            >LinkedIn</a
+          >
+        </nav>
+      </div>
+    </footer>
+
+    <script src="translations.js"></script>
+    <script src="main.js"></script>
+    <script>
+      (function () {
+        var docs = {
+          "an-packaging": {
+            meta: "Application note | March 2026",
+            title: "Localizing shorts in advanced packaging with NV magnetometry"
+          },
+          "wp-fa": {
+            meta: "White paper | January 2026",
+            title: "Quantum sensing vs. traditional FA: a comparative workflow study"
+          },
+          "an-sic": {
+            meta: "Application note | November 2025",
+            title: "Current density mapping in SiC power MOSFETs under load"
+          },
+          brochure: {
+            meta: "Product brochure | 2026",
+            title: "QuantumDiamonds In-Lab system brochure"
+          }
+        };
+        var id = new URLSearchParams(window.location.search).get("id");
+        var doc = docs[id];
+        if (!doc) return;
+        document.getElementById("pub-meta").textContent = doc.meta;
+        document.getElementById("pub-title").textContent = doc.title;
+        document.title = doc.title + " | QuantumDiamonds";
+      })();
+    </script>
+  </body>
+</html>

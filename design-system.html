@@ -3,7 +3,7 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Design system — QuantumDiamonds concept</title>
+    <title>Design system | QuantumDiamonds concept</title>
     <meta
       name="description"
       content="Design tokens, components and marketing mockups for the QuantumDiamonds AccellionX concept."
@@ -11,57 +11,57 @@
     <link rel="stylesheet" href="styles.css" />
   </head>
   <body>
-    <div class="concept-banner">Concept for QuantumDiamonds by AccellionX</div>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <aside class="concept-banner">Concept for QuantumDiamonds by AccellionX</aside>
 
     <header class="site-header">
       <div class="container site-header__inner">
         <a class="logo" href="index.html">Quantum<span>Diamonds</span></a>
-
+        <button
+          class="nav-toggle"
+          type="button"
+          data-nav-toggle
+          aria-expanded="false"
+          data-i18n-aria="nav.menu"
+          aria-label="Open menu"
+        >
+          <span></span>
+        </button>
         <nav class="nav" data-nav aria-label="Primary">
-          <a class="nav__link" href="index.html#products" data-i18n="nav.product">Product</a>
-          <a class="nav__link" href="index.html#applications" data-i18n="nav.applications"
-            >Applications</a
-          >
-          <a class="nav__link" href="index.html#publications" data-i18n="nav.publications"
-            >Publications</a
-          >
+                    <a class="nav__link" href="index.html#products" data-i18n="nav.product">Product</a>
+          <a class="nav__link" href="index.html#applications" data-i18n="nav.applications">Applications</a>
+          <a class="nav__link" href="index.html#publications" data-i18n="nav.publications">Publications</a>
           <a class="nav__link" href="index.html#about" data-i18n="nav.about">About</a>
           <a class="nav__link" href="index.html#newsroom" data-i18n="nav.newsroom">Newsroom</a>
           <a class="nav__link" href="index.html#careers" data-i18n="nav.careers">Careers</a>
           <a class="nav__link" href="index.html#contact" data-i18n="nav.contact">Contact</a>
-        </nav>
-
-        <div class="header-actions">
-          <div class="lang-switcher">
-            <button
-              class="lang-switcher__btn"
-              type="button"
-              data-lang-toggle
-              aria-haspopup="listbox"
-              aria-label="Language"
-            >
-              <span data-lang-current>EN</span>
-            </button>
-            <div class="lang-switcher__menu" data-lang-menu role="listbox">
-              <button class="lang-switcher__option" type="button" data-lang="en" role="option">EN</button>
-              <button class="lang-switcher__option" type="button" data-lang="ko" role="option">KO</button>
-              <button class="lang-switcher__option" type="button" data-lang="ja" role="option">JA</button>
-              <button class="lang-switcher__option" type="button" data-lang="zh-TW" role="option">
-                繁體中文
+          <div class="nav__tools">
+            <div class="lang-switcher">
+              <button
+                class="lang-switcher__btn"
+                type="button"
+                data-lang-toggle
+                aria-haspopup="listbox"
+                aria-expanded="false"
+                data-i18n-aria="nav.language"
+                aria-label="Language"
+              >
+                <span data-lang-current>EN</span>
               </button>
+              <div class="lang-switcher__menu" data-lang-menu role="listbox">
+                <button class="lang-switcher__option" type="button" data-lang="en" role="option">EN</button>
+                <button class="lang-switcher__option" type="button" data-lang="ko" role="option">KO</button>
+                <button class="lang-switcher__option" type="button" data-lang="ja" role="option">JA</button>
+                <button class="lang-switcher__option" type="button" data-lang="zh-TW" role="option">繁體中文</button>
+              </div>
             </div>
+            <a class="btn btn--ghost btn--sm" href="portal-login.html" data-i18n="nav.login">Customer login</a>
           </div>
-          <a class="btn btn--ghost btn--sm" href="portal-login.html" data-i18n="nav.login"
-            >Customer login</a
-          >
-          <button class="nav-toggle" type="button" data-nav-toggle aria-label="Open menu">
-            <span></span>
-          </button>
-        </div>
+        </nav>
       </div>
     </header>
 
-    <main class="ds-page">
+    <main id="main" class="ds-page">
       <section class="section section--tight">
         <div class="container">
           <header class="section__header">
@@ -82,73 +82,147 @@
             <h2 class="ds-block__title">Colour palette</h2>
             <div class="swatch-grid">
               <div class="swatch">
-                <div class="swatch__chip" style="background: var(--color-bg)"></div>
+                <div class="swatch__chip" style="--swatch-color: var(--color-bg)"></div>
                 <div class="swatch__meta">
                   <div class="swatch__name">Background</div>
-                  <div class="swatch__value">--color-bg</div>
+                  <div class="swatch__token">--color-bg</div>
+                  <div class="swatch__value">#070b14</div>
                 </div>
               </div>
               <div class="swatch">
-                <div class="swatch__chip" style="background: var(--color-bg-elevated)"></div>
+                <div class="swatch__chip" style="--swatch-color: var(--color-bg-elevated)"></div>
                 <div class="swatch__meta">
                   <div class="swatch__name">Elevated</div>
-                  <div class="swatch__value">--color-bg-elevated</div>
+                  <div class="swatch__token">--color-bg-elevated</div>
+                  <div class="swatch__value">#0d1424</div>
                 </div>
               </div>
               <div class="swatch">
-                <div class="swatch__chip" style="background: var(--color-bg-surface)"></div>
+                <div class="swatch__chip" style="--swatch-color: var(--color-bg-surface)"></div>
                 <div class="swatch__meta">
                   <div class="swatch__name">Surface</div>
-                  <div class="swatch__value">--color-bg-surface</div>
+                  <div class="swatch__token">--color-bg-surface</div>
+                  <div class="swatch__value">#121a2e</div>
                 </div>
               </div>
               <div class="swatch">
-                <div class="swatch__chip" style="background: var(--color-bg-muted)"></div>
+                <div class="swatch__chip" style="--swatch-color: var(--color-bg-muted)"></div>
                 <div class="swatch__meta">
                   <div class="swatch__name">Muted</div>
-                  <div class="swatch__value">--color-bg-muted</div>
+                  <div class="swatch__token">--color-bg-muted</div>
+                  <div class="swatch__value">#18233a</div>
                 </div>
               </div>
               <div class="swatch">
-                <div class="swatch__chip" style="background: var(--color-text)"></div>
+                <div class="swatch__chip" style="--swatch-color: var(--color-banner)"></div>
+                <div class="swatch__meta">
+                  <div class="swatch__name">Banner</div>
+                  <div class="swatch__token">--color-banner</div>
+                  <div class="swatch__value">#0a1628</div>
+                </div>
+              </div>
+              <div class="swatch">
+                <div class="swatch__chip" style="--swatch-color: var(--color-border)"></div>
+                <div class="swatch__meta">
+                  <div class="swatch__name">Border</div>
+                  <div class="swatch__token">--color-border</div>
+                  <div class="swatch__value">rgba(255,255,255,0.08)</div>
+                </div>
+              </div>
+              <div class="swatch">
+                <div class="swatch__chip" style="--swatch-color: var(--color-border-strong)"></div>
+                <div class="swatch__meta">
+                  <div class="swatch__name">Border strong</div>
+                  <div class="swatch__token">--color-border-strong</div>
+                  <div class="swatch__value">rgba(255,255,255,0.16)</div>
+                </div>
+              </div>
+              <div class="swatch">
+                <div class="swatch__chip" style="--swatch-color: var(--color-text)"></div>
                 <div class="swatch__meta">
                   <div class="swatch__name">Text</div>
-                  <div class="swatch__value">--color-text</div>
+                  <div class="swatch__token">--color-text</div>
+                  <div class="swatch__value">#f4f7fb</div>
                 </div>
               </div>
               <div class="swatch">
-                <div class="swatch__chip" style="background: var(--color-text-muted)"></div>
+                <div class="swatch__chip" style="--swatch-color: var(--color-text-muted)"></div>
                 <div class="swatch__meta">
                   <div class="swatch__name">Text muted</div>
-                  <div class="swatch__value">--color-text-muted</div>
+                  <div class="swatch__token">--color-text-muted</div>
+                  <div class="swatch__value">#9aa8bc</div>
                 </div>
               </div>
               <div class="swatch">
-                <div class="swatch__chip" style="background: var(--color-accent)"></div>
+                <div class="swatch__chip" style="--swatch-color: var(--color-text-subtle)"></div>
+                <div class="swatch__meta">
+                  <div class="swatch__name">Text subtle</div>
+                  <div class="swatch__token">--color-text-subtle</div>
+                  <div class="swatch__value">#6b7a90</div>
+                </div>
+              </div>
+              <div class="swatch">
+                <div class="swatch__chip" style="--swatch-color: var(--color-accent)"></div>
                 <div class="swatch__meta">
                   <div class="swatch__name">Accent</div>
-                  <div class="swatch__value">--color-accent</div>
+                  <div class="swatch__token">--color-accent</div>
+                  <div class="swatch__value">#22d3ee</div>
                 </div>
               </div>
               <div class="swatch">
-                <div class="swatch__chip" style="background: var(--color-accent-hover)"></div>
+                <div class="swatch__chip" style="--swatch-color: var(--color-accent-hover)"></div>
                 <div class="swatch__meta">
                   <div class="swatch__name">Accent hover</div>
-                  <div class="swatch__value">--color-accent-hover</div>
+                  <div class="swatch__token">--color-accent-hover</div>
+                  <div class="swatch__value">#67e8f9</div>
                 </div>
               </div>
               <div class="swatch">
-                <div class="swatch__chip" style="background: var(--color-success)"></div>
+                <div class="swatch__chip" style="--swatch-color: var(--color-accent-muted)"></div>
+                <div class="swatch__meta">
+                  <div class="swatch__name">Accent muted</div>
+                  <div class="swatch__token">--color-accent-muted</div>
+                  <div class="swatch__value">rgba(34,211,238,0.12)</div>
+                </div>
+              </div>
+              <div class="swatch">
+                <div class="swatch__chip" style="--swatch-color: var(--color-accent-border)"></div>
+                <div class="swatch__meta">
+                  <div class="swatch__name">Accent border</div>
+                  <div class="swatch__token">--color-accent-border</div>
+                  <div class="swatch__value">rgba(34,211,238,0.35)</div>
+                </div>
+              </div>
+              <div class="swatch">
+                <div class="swatch__chip" style="--swatch-color: var(--color-success)"></div>
                 <div class="swatch__meta">
                   <div class="swatch__name">Success</div>
-                  <div class="swatch__value">--color-success</div>
+                  <div class="swatch__token">--color-success</div>
+                  <div class="swatch__value">#34d399</div>
                 </div>
               </div>
               <div class="swatch">
-                <div class="swatch__chip" style="background: var(--color-danger)"></div>
+                <div class="swatch__chip" style="--swatch-color: var(--color-danger)"></div>
                 <div class="swatch__meta">
                   <div class="swatch__name">Danger</div>
-                  <div class="swatch__value">--color-danger</div>
+                  <div class="swatch__token">--color-danger</div>
+                  <div class="swatch__value">#f87171</div>
+                </div>
+              </div>
+              <div class="swatch">
+                <div class="swatch__chip" style="--swatch-color: var(--color-white)"></div>
+                <div class="swatch__meta">
+                  <div class="swatch__name">White</div>
+                  <div class="swatch__token">--color-white</div>
+                  <div class="swatch__value">#ffffff</div>
+                </div>
+              </div>
+              <div class="swatch">
+                <div class="swatch__chip" style="--swatch-color: var(--color-black)"></div>
+                <div class="swatch__meta">
+                  <div class="swatch__name">Black</div>
+                  <div class="swatch__token">--color-black</div>
+                  <div class="swatch__value">#000000</div>
                 </div>
               </div>
             </div>
@@ -242,7 +316,7 @@
                 <p class="card__body">
                   Elevated surface with border. Used for products, publications and applications.
                 </p>
-                <a class="card__link" href="#">Read</a>
+                <a class="card__link" href="publication-detail.html">Read</a>
               </article>
               <article class="card">
                 <span class="card__tag card__tag--muted">In development</span>
@@ -253,7 +327,7 @@
                 <div class="pdf-card__icon" aria-hidden="true">PDF</div>
                 <h3 class="card__title" style="font-size: var(--text-base)">Portal PDF card</h3>
                 <p class="card__body" style="margin-bottom: 0">Downloadable resource pattern.</p>
-                <a class="btn btn--secondary btn--sm" href="#">Download</a>
+                <a class="btn btn--secondary btn--sm" href="files/placeholder.pdf" download>Download</a>
               </article>
             </div>
           </div>
@@ -417,13 +491,13 @@
     <footer class="site-footer">
       <div class="container site-footer__inner">
         <p class="site-footer__brand" data-i18n="footer.brand">
-          © QuantumDiamonds — Concept by AccellionX
+          © QuantumDiamonds | Concept by AccellionX
         </p>
         <nav class="site-footer__links" aria-label="Footer">
           <a href="index.html">Home</a>
-          <a href="#" data-i18n="footer.imprint">Imprint</a>
-          <a href="#" data-i18n="footer.privacy">Privacy</a>
-          <a href="https://www.linkedin.com/" data-i18n="footer.linkedin" rel="noopener noreferrer"
+          <a href="imprint.html" data-i18n="footer.imprint">Imprint</a>
+          <a href="privacy.html" data-i18n="footer.privacy">Privacy</a>
+          <a href="https://www.linkedin.com/company/quantumdiamonds/" data-i18n="footer.linkedin" rel="noopener noreferrer"
             >LinkedIn</a
           >
         </nav>

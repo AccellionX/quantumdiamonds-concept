@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>News | QuantumDiamonds</title>
+    <meta name="description" content="News detail placeholder for the QuantumDiamonds concept site." />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <aside class="concept-banner">Concept for QuantumDiamonds by AccellionX</aside>
+
+    <header class="site-header">
+      <div class="container site-header__inner">
+        <a class="logo" href="index.html">Quantum<span>Diamonds</span></a>
+        <button
+          class="nav-toggle"
+          type="button"
+          data-nav-toggle
+          aria-expanded="false"
+          data-i18n-aria="nav.menu"
+          aria-label="Open menu"
+        >
+          <span></span>
+        </button>
+        <nav class="nav" data-nav aria-label="Primary">
+                    <a class="nav__link" href="index.html#products" data-i18n="nav.product">Product</a>
+          <a class="nav__link" href="index.html#applications" data-i18n="nav.applications">Applications</a>
+          <a class="nav__link" href="index.html#publications" data-i18n="nav.publications">Publications</a>
+          <a class="nav__link" href="index.html#about" data-i18n="nav.about">About</a>
+          <a class="nav__link" href="index.html#newsroom" data-i18n="nav.newsroom">Newsroom</a>
+          <a class="nav__link" href="index.html#careers" data-i18n="nav.careers">Careers</a>
+          <a class="nav__link" href="index.html#contact" data-i18n="nav.contact">Contact</a>
+          <div class="nav__tools">
+            <div class="lang-switcher">
+              <button
+                class="lang-switcher__btn"
+                type="button"
+                data-lang-toggle
+                aria-haspopup="listbox"
+                aria-expanded="false"
+                data-i18n-aria="nav.language"
+                aria-label="Language"
+              >
+                <span data-lang-current>EN</span>
+              </button>
+              <div class="lang-switcher__menu" data-lang-menu role="listbox">
+                <button class="lang-switcher__option" type="button" data-lang="en" role="option">EN</button>
+                <button class="lang-switcher__option" type="button" data-lang="ko" role="option">KO</button>
+                <button class="lang-switcher__option" type="button" data-lang="ja" role="option">JA</button>
+                <button class="lang-switcher__option" type="button" data-lang="zh-TW" role="option">繁體中文</button>
+              </div>
+            </div>
+            <a class="btn btn--ghost btn--sm" href="portal-login.html" data-i18n="nav.login">Customer login</a>
+          </div>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main" class="section">
+      <div class="container" style="max-width: 720px">
+        <p class="card__meta" id="news-meta">July 2026</p>
+        <h1 class="section__title" id="news-title">
+          QuantumDiamonds raises €91M to scale quantum-based chip inspection
+        </h1>
+        <p class="section__lead" id="news-lead" style="margin-bottom: var(--space-8)">
+          Series B funding accelerates In-Line development and expands global applications support
+          across Asia and North America.
+        </p>
+        <p class="text-muted" style="margin-bottom: var(--space-8)">
+          This is a placeholder news article for the AccellionX concept demo. QuantumDiamonds will use
+          the round to scale manufacturing of In-Lab systems, advance wafer-level In-Line inspection,
+          and grow customer success teams in Munich, Sunnyvale and Hsinchu.
+        </p>
+        <a class="btn btn--secondary" href="index.html#newsroom">Back to newsroom</a>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container site-footer__inner">
+        <p class="site-footer__brand" data-i18n="footer.brand">© QuantumDiamonds | Concept by AccellionX</p>
+        <nav class="site-footer__links" aria-label="Footer">
+          <a href="imprint.html" data-i18n="footer.imprint">Imprint</a>
+          <a href="privacy.html" data-i18n="footer.privacy">Privacy</a>
+          <a
+            href="https://www.linkedin.com/company/quantumdiamonds/"
+            data-i18n="footer.linkedin"
+            rel="noopener noreferrer"
+            >LinkedIn</a
+          >
+        </nav>
+      </div>
+    </footer>
+
+    <script src="translations.js"></script>
+    <script src="main.js"></script>
+    <script>
+      (function () {
+        var articles = {
+          "series-b": {
+            meta: "July 2026",
+            title: "QuantumDiamonds raises €91M to scale quantum-based chip inspection",
+            lead:
+              "Series B funding accelerates In-Line development and expands global applications support across Asia and North America."
+          },
+          "hsinchu-lab": {
+            meta: "April 2026",
+            title: "Hsinchu applications lab opens for Taiwanese customers",
+            lead: "On-site demos and sample evaluation now available at our new Taiwan facility."
+          },
+          "sunnyvale-ship": {
+            meta: "December 2025",
+            title: "In-Lab system ships to first US semiconductor customer",
+            lead:
+              "Sunnyvale installation marks QuantumDiamonds' first commercial deployment in North America."
+          }
+        };
+        var id = new URLSearchParams(window.location.search).get("id");
+        var article = articles[id];
+        if (!article) return;
+        document.getElementById("news-meta").textContent = article.meta;
+        document.getElementById("news-title").textContent = article.title;
+        document.getElementById("news-lead").textContent = article.lead;
+        document.title = article.title + " | QuantumDiamonds";
+      })();
+    </script>
+  </body>
+</html>

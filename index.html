@@ -3,7 +3,7 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>QuantumDiamonds — Quantum sensing for semiconductor failure analysis</title>
+    <title>QuantumDiamonds | Quantum sensing for semiconductor failure analysis</title>
     <meta
       name="description"
       content="Localize semiconductor defects with diamond quantum sensors. Non-destructive magnetic field imaging for failure analysis labs and fabs."
@@ -11,51 +11,57 @@
     <link rel="stylesheet" href="styles.css" />
   </head>
   <body>
-    <div class="concept-banner">Concept for QuantumDiamonds by AccellionX</div>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <aside class="concept-banner">Concept for QuantumDiamonds by AccellionX</aside>
 
     <header class="site-header">
       <div class="container site-header__inner">
         <a class="logo" href="index.html">Quantum<span>Diamonds</span></a>
-
+        <button
+          class="nav-toggle"
+          type="button"
+          data-nav-toggle
+          aria-expanded="false"
+          data-i18n-aria="nav.menu"
+          aria-label="Open menu"
+        >
+          <span></span>
+        </button>
         <nav class="nav" data-nav aria-label="Primary">
-          <a class="nav__link" href="#products" data-i18n="nav.product">Product</a>
+                    <a class="nav__link" href="#products" data-i18n="nav.product">Product</a>
           <a class="nav__link" href="#applications" data-i18n="nav.applications">Applications</a>
           <a class="nav__link" href="#publications" data-i18n="nav.publications">Publications</a>
           <a class="nav__link" href="#about" data-i18n="nav.about">About</a>
           <a class="nav__link" href="#newsroom" data-i18n="nav.newsroom">Newsroom</a>
           <a class="nav__link" href="#careers" data-i18n="nav.careers">Careers</a>
           <a class="nav__link" href="#contact" data-i18n="nav.contact">Contact</a>
-        </nav>
-
-        <div class="header-actions">
-          <div class="lang-switcher">
-            <button
-              class="lang-switcher__btn"
-              type="button"
-              data-lang-toggle
-              aria-haspopup="listbox"
-              aria-label="Language"
-            >
-              <span data-lang-current>EN</span>
-            </button>
-            <div class="lang-switcher__menu" data-lang-menu role="listbox">
-              <button class="lang-switcher__option" type="button" data-lang="en" role="option">EN</button>
-              <button class="lang-switcher__option" type="button" data-lang="ko" role="option">KO</button>
-              <button class="lang-switcher__option" type="button" data-lang="ja" role="option">JA</button>
-              <button class="lang-switcher__option" type="button" data-lang="zh-TW" role="option">
-                繁體中文
+          <div class="nav__tools">
+            <div class="lang-switcher">
+              <button
+                class="lang-switcher__btn"
+                type="button"
+                data-lang-toggle
+                aria-haspopup="listbox"
+                aria-expanded="false"
+                data-i18n-aria="nav.language"
+                aria-label="Language"
+              >
+                <span data-lang-current>EN</span>
               </button>
+              <div class="lang-switcher__menu" data-lang-menu role="listbox">
+                <button class="lang-switcher__option" type="button" data-lang="en" role="option">EN</button>
+                <button class="lang-switcher__option" type="button" data-lang="ko" role="option">KO</button>
+                <button class="lang-switcher__option" type="button" data-lang="ja" role="option">JA</button>
+                <button class="lang-switcher__option" type="button" data-lang="zh-TW" role="option">繁體中文</button>
+              </div>
             </div>
+            <a class="btn btn--ghost btn--sm" href="portal-login.html" data-i18n="nav.login">Customer login</a>
           </div>
-          <a class="btn btn--ghost btn--sm" href="portal-login.html" data-i18n="nav.login">Customer login</a>
-          <button class="nav-toggle" type="button" data-nav-toggle aria-label="Open menu">
-            <span></span>
-          </button>
-        </div>
+        </nav>
       </div>
     </header>
 
-    <main>
+    <main id="main">
       <!-- 1. Hero -->
       <section class="hero" id="top" aria-labelledby="hero-title">
         <canvas class="hero__canvas" id="hero-canvas" aria-hidden="true"></canvas>
@@ -65,7 +71,7 @@
             See inside the chip. Localize semiconductor defects with quantum sensing.
           </h1>
           <p class="hero__subtext" data-i18n="hero.subtext">
-            Non-destructive magnetic field imaging with diamond quantum sensors — pinpoint current
+            Non-destructive magnetic field imaging with diamond quantum sensors, pinpoint current
             paths and failure sites at nanoscale resolution.
           </p>
           <div class="btn-group">
@@ -99,7 +105,7 @@
             <span class="section__eyebrow" data-i18n="how.eyebrow">Process</span>
             <h2 class="section__title" id="how-title" data-i18n="how.title">How it works</h2>
             <p class="section__lead" data-i18n="how.lead">
-              Three steps from mounted device to localized fault — without destructive deprocessing.
+              Three steps from mounted device to localized fault, without destructive deprocessing.
             </p>
           </header>
           <ol class="steps">
@@ -148,7 +154,10 @@
                 Production-ready for FA labs.
               </p>
               <div class="product-card__footer">
-                <a class="btn btn--secondary btn--sm" href="#publications" data-i18n="products.inlab.cta"
+                <a
+                  class="btn btn--secondary btn--sm"
+                  href="publication-detail.html?id=brochure"
+                  data-i18n="products.inlab.cta"
                   >Download brochure</a
                 >
               </div>
@@ -174,7 +183,7 @@
             <span class="section__eyebrow" data-i18n="apps.eyebrow">Use cases</span>
             <h2 class="section__title" id="apps-title" data-i18n="apps.title">Applications</h2>
             <p class="section__lead" data-i18n="apps.lead">
-              From advanced packaging to power devices — one sensing platform across critical FA
+              From advanced packaging to power devices, one sensing platform across critical FA
               workflows.
             </p>
           </header>
@@ -254,7 +263,12 @@
               <span class="card__tag">Application note</span>
               <p class="card__meta">March 2026</p>
               <h3 class="card__title">Localizing shorts in advanced packaging with NV magnetometry</h3>
-              <a class="card__link" href="#" data-i18n="pubs.read">Read</a>
+              <a
+                class="card__link"
+                href="publication-detail.html?id=an-packaging"
+                data-i18n="pubs.read"
+                >Read</a
+              >
             </article>
             <article class="card">
               <span class="card__tag">White paper</span>
@@ -262,13 +276,23 @@
               <h3 class="card__title">
                 Quantum sensing vs. traditional FA: a comparative workflow study
               </h3>
-              <a class="card__link" href="#" data-i18n="pubs.read">Read</a>
+              <a
+                class="card__link"
+                href="publication-detail.html?id=wp-fa"
+                data-i18n="pubs.read"
+                >Read</a
+              >
             </article>
             <article class="card">
               <span class="card__tag">Application note</span>
               <p class="card__meta">November 2025</p>
               <h3 class="card__title">Current density mapping in SiC power MOSFETs under load</h3>
-              <a class="card__link" href="#" data-i18n="pubs.read">Read</a>
+              <a
+                class="card__link"
+                href="publication-detail.html?id=an-sic"
+                data-i18n="pubs.read"
+                >Read</a
+              >
             </article>
           </div>
         </div>
@@ -294,7 +318,7 @@
                 Series B funding accelerates In-Line development and expands global applications
                 support across Asia and North America.
               </p>
-              <a class="card__link" href="#">Read more</a>
+              <a class="card__link" href="news-detail.html?id=series-b" data-i18n="news.readmore">Read more</a>
             </article>
             <article class="card">
               <p class="card__meta">April 2026</p>
@@ -302,7 +326,7 @@
               <p class="card__body">
                 On-site demos and sample evaluation now available at our new Taiwan facility.
               </p>
-              <a class="card__link" href="#">Read more</a>
+              <a class="card__link" href="news-detail.html?id=hsinchu-lab" data-i18n="news.readmore">Read more</a>
             </article>
             <article class="card">
               <p class="card__meta">December 2025</p>
@@ -311,7 +335,7 @@
                 Sunnyvale installation marks QuantumDiamonds' first commercial deployment in North
                 America.
               </p>
-              <a class="card__link" href="#">Read more</a>
+              <a class="card__link" href="news-detail.html?id=sunnyvale-ship" data-i18n="news.readmore">Read more</a>
             </article>
           </div>
         </div>
@@ -348,8 +372,10 @@
               <a href="https://qd-st.com">qd-st.com</a>
             </p>
           </div>
-          <div class="contact__form-wrap" id="contact-quote">
-            <form class="form" id="contact-form" action="#" method="post">
+          <div class="contact__form-wrap">
+            <span id="contact-quote" class="contact-target" tabindex="-1"></span>
+            <span id="contact-demo" class="contact-target" tabindex="-1"></span>
+            <form class="form" id="contact-form" action="index.html#contact" method="get">
               <div class="form-field">
                 <label for="contact-name" data-i18n="contact.name">Name</label>
                 <input id="contact-name" name="name" type="text" required autocomplete="name" />
@@ -374,7 +400,7 @@
                   autocomplete="email"
                 />
               </div>
-              <div class="form-field" id="contact-demo">
+              <div class="form-field">
                 <label for="contact-interest" data-i18n="contact.interest">Interest</label>
                 <select id="contact-interest" name="interest" required>
                   <option value="quote" data-i18n-option="contact.interest.quote">Quote</option>
@@ -396,37 +422,23 @@
     <footer class="site-footer">
       <div class="container site-footer__inner">
         <p class="site-footer__brand" data-i18n="footer.brand">
-          © QuantumDiamonds — Concept by AccellionX
+          © QuantumDiamonds | Concept by AccellionX
         </p>
         <nav class="site-footer__links" aria-label="Footer">
-          <a href="#" data-i18n="footer.imprint">Imprint</a>
-          <a href="#" data-i18n="footer.privacy">Privacy</a>
-          <a href="https://www.linkedin.com/" data-i18n="footer.linkedin" rel="noopener noreferrer"
+          <a href="imprint.html" data-i18n="footer.imprint">Imprint</a>
+          <a href="privacy.html" data-i18n="footer.privacy">Privacy</a>
+          <a
+            href="https://www.linkedin.com/company/quantumdiamonds/"
+            data-i18n="footer.linkedin"
+            rel="noopener noreferrer"
             >LinkedIn</a
           >
-          <a href="design-system.html">Design system</a>
+          <a href="design-system.html" data-i18n="footer.design">Design system</a>
         </nav>
       </div>
     </footer>
 
     <script src="translations.js"></script>
     <script src="main.js"></script>
-    <script>
-      /* Deep-link hero CTAs to different contact intents */
-      (function () {
-        var interest = document.getElementById("contact-interest");
-        if (!interest) return;
-        document.querySelectorAll('a[href="#contact-quote"]').forEach(function (a) {
-          a.addEventListener("click", function () {
-            interest.value = "quote";
-          });
-        });
-        document.querySelectorAll('a[href="#contact-demo"]').forEach(function (a) {
-          a.addEventListener("click", function () {
-            interest.value = "demo";
-          });
-        });
-      })();
-    </script>
   </body>
 </html>

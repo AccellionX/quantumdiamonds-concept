@@ -1,0 +1,4 @@
+node_modules/
+package-lock.json
+lighthouse-report.json
+.DS_Store

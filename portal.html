@@ -4,141 +4,143 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="robots" content="noindex, nofollow" />
-    <title>Customer portal — QuantumDiamonds</title>
+    <title>Customer portal | QuantumDiamonds</title>
     <meta name="description" content="Private customer resources for QuantumDiamonds systems." />
     <link rel="stylesheet" href="styles.css" />
   </head>
   <body>
-    <div class="concept-banner">Concept for QuantumDiamonds by AccellionX</div>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <aside class="concept-banner">Concept for QuantumDiamonds by AccellionX</aside>
 
     <header class="site-header">
       <div class="container site-header__inner">
         <a class="logo" href="index.html">Quantum<span>Diamonds</span></a>
-
+        <button
+          class="nav-toggle"
+          type="button"
+          data-nav-toggle
+          aria-expanded="false"
+          data-i18n-aria="nav.menu"
+          aria-label="Open menu"
+        >
+          <span></span>
+        </button>
         <nav class="nav" data-nav aria-label="Primary">
-          <a class="nav__link" href="index.html#products" data-i18n="nav.product">Product</a>
-          <a class="nav__link" href="index.html#applications" data-i18n="nav.applications"
-            >Applications</a
-          >
-          <a class="nav__link" href="index.html#publications" data-i18n="nav.publications"
-            >Publications</a
-          >
+                    <a class="nav__link" href="index.html#products" data-i18n="nav.product">Product</a>
+          <a class="nav__link" href="index.html#applications" data-i18n="nav.applications">Applications</a>
+          <a class="nav__link" href="index.html#publications" data-i18n="nav.publications">Publications</a>
           <a class="nav__link" href="index.html#about" data-i18n="nav.about">About</a>
           <a class="nav__link" href="index.html#newsroom" data-i18n="nav.newsroom">Newsroom</a>
           <a class="nav__link" href="index.html#careers" data-i18n="nav.careers">Careers</a>
           <a class="nav__link" href="index.html#contact" data-i18n="nav.contact">Contact</a>
-        </nav>
-
-        <div class="header-actions">
-          <div class="lang-switcher">
-            <button
-              class="lang-switcher__btn"
-              type="button"
-              data-lang-toggle
-              aria-haspopup="listbox"
-              aria-label="Language"
-            >
-              <span data-lang-current>EN</span>
-            </button>
-            <div class="lang-switcher__menu" data-lang-menu role="listbox">
-              <button class="lang-switcher__option" type="button" data-lang="en" role="option">EN</button>
-              <button class="lang-switcher__option" type="button" data-lang="ko" role="option">KO</button>
-              <button class="lang-switcher__option" type="button" data-lang="ja" role="option">JA</button>
-              <button class="lang-switcher__option" type="button" data-lang="zh-TW" role="option">
-                繁體中文
+          <div class="nav__tools">
+            <div class="lang-switcher">
+              <button
+                class="lang-switcher__btn"
+                type="button"
+                data-lang-toggle
+                aria-haspopup="listbox"
+                aria-expanded="false"
+                data-i18n-aria="nav.language"
+                aria-label="Language"
+              >
+                <span data-lang-current>EN</span>
               </button>
+              <div class="lang-switcher__menu" data-lang-menu role="listbox">
+                <button class="lang-switcher__option" type="button" data-lang="en" role="option">EN</button>
+                <button class="lang-switcher__option" type="button" data-lang="ko" role="option">KO</button>
+                <button class="lang-switcher__option" type="button" data-lang="ja" role="option">JA</button>
+                <button class="lang-switcher__option" type="button" data-lang="zh-TW" role="option">繁體中文</button>
+              </div>
             </div>
+            <a class="btn btn--ghost btn--sm" href="portal-login.html" data-i18n="nav.signout">Sign out</a>
           </div>
-          <a class="btn btn--ghost btn--sm" href="portal-login.html">Sign out</a>
-          <button class="nav-toggle" type="button" data-nav-toggle aria-label="Open menu">
-            <span></span>
-          </button>
-        </div>
+        </nav>
       </div>
     </header>
 
     <div class="portal-layout">
       <aside class="portal-sidebar" aria-label="Portal navigation">
-        <p class="portal-sidebar__label">Library</p>
+        <p class="portal-sidebar__label" data-i18n="portal.library">Library</p>
         <nav class="portal-nav">
-          <a class="portal-nav__link is-active" href="#notes">Application notes</a>
-          <a class="portal-nav__link" href="#videos">Videos</a>
-          <a class="portal-nav__link" href="#manuals">Manuals</a>
-          <a class="portal-nav__link" href="#software">Software</a>
+          <a class="portal-nav__link is-active" href="#notes" data-i18n="portal.notes">Application notes</a>
+          <a class="portal-nav__link" href="#videos" data-i18n="portal.videos">Videos</a>
+          <a class="portal-nav__link" href="#manuals" data-i18n="portal.manuals">Manuals</a>
+          <a class="portal-nav__link" href="#software" data-i18n="portal.software">Software</a>
         </nav>
       </aside>
 
-      <main class="portal-main">
-        <span class="portal-badge">Private area, not indexed by search engines</span>
+      <main id="main" class="portal-main">
+        <span class="portal-badge" data-i18n="portal.badge">Private area, not indexed by search engines</span>
 
         <section class="portal-section" id="notes" aria-labelledby="notes-title">
-          <h1 class="portal-section__title" id="notes-title">Application notes</h1>
+          <h1 class="portal-section__title" id="notes-title" data-i18n="portal.notes">Application notes</h1>
           <div class="grid grid--3">
             <article class="card pdf-card">
               <div class="pdf-card__icon" aria-hidden="true">PDF</div>
               <h2 class="card__title" style="font-size: var(--text-base)">
-                AN-012 — Short localization in 2.5D packages
+                AN-012 - Short localization in 2.5D packages
               </h2>
               <p class="card__body" style="margin-bottom: 0">
                 Step-by-step workflow for opaque package inspection with In-Lab.
               </p>
-              <a class="btn btn--secondary btn--sm" href="#">Download</a>
+              <a class="btn btn--secondary btn--sm" href="files/placeholder.pdf" download data-i18n="portal.download">Download</a>
             </article>
             <article class="card pdf-card">
               <div class="pdf-card__icon" aria-hidden="true">PDF</div>
               <h2 class="card__title" style="font-size: var(--text-base)">
-                AN-014 — SiC MOSFET current mapping under bias
+                AN-014 - SiC MOSFET current mapping under bias
               </h2>
               <p class="card__body" style="margin-bottom: 0">
                 Bias conditions, scan parameters and interpretation guide.
               </p>
-              <a class="btn btn--secondary btn--sm" href="#">Download</a>
+              <a class="btn btn--secondary btn--sm" href="files/placeholder.pdf" download data-i18n="portal.download">Download</a>
             </article>
             <article class="card pdf-card">
               <div class="pdf-card__icon" aria-hidden="true">PDF</div>
               <h2 class="card__title" style="font-size: var(--text-base)">
-                AN-018 — Sample mounting best practices
+                AN-018 - Sample mounting best practices
               </h2>
               <p class="card__body" style="margin-bottom: 0">
                 Fixtures, thermal considerations and vibration isolation.
               </p>
-              <a class="btn btn--secondary btn--sm" href="#">Download</a>
+              <a class="btn btn--secondary btn--sm" href="files/placeholder.pdf" download data-i18n="portal.download">Download</a>
             </article>
             <article class="card pdf-card">
               <div class="pdf-card__icon" aria-hidden="true">PDF</div>
               <h2 class="card__title" style="font-size: var(--text-base)">
-                AN-021 — Leakage path tracing in SoCs
+                AN-021 - Leakage path tracing in SoCs
               </h2>
               <p class="card__body" style="margin-bottom: 0">
                 Multi-layer reconstruction techniques for complex dies.
               </p>
-              <a class="btn btn--secondary btn--sm" href="#">Download</a>
+              <a class="btn btn--secondary btn--sm" href="files/placeholder.pdf" download data-i18n="portal.download">Download</a>
             </article>
             <article class="card pdf-card">
               <div class="pdf-card__icon" aria-hidden="true">PDF</div>
               <h2 class="card__title" style="font-size: var(--text-base)">
-                AN-023 — Comparing NV sensing to OBIRCH
+                AN-023 - Comparing NV sensing to OBIRCH
               </h2>
               <p class="card__body" style="margin-bottom: 0">
                 Side-by-side results and when to use each method.
               </p>
-              <a class="btn btn--secondary btn--sm" href="#">Download</a>
+              <a class="btn btn--secondary btn--sm" href="files/placeholder.pdf" download data-i18n="portal.download">Download</a>
             </article>
             <article class="card pdf-card">
               <div class="pdf-card__icon" aria-hidden="true">PDF</div>
               <h2 class="card__title" style="font-size: var(--text-base)">
-                AN-025 — TSV inspection through silicon
+                AN-025 - TSV inspection through silicon
               </h2>
               <p class="card__body" style="margin-bottom: 0">
                 Through-silicon imaging parameters for advanced packaging.
               </p>
-              <a class="btn btn--secondary btn--sm" href="#">Download</a>
+              <a class="btn btn--secondary btn--sm" href="files/placeholder.pdf" download data-i18n="portal.download">Download</a>
             </article>
           </div>
         </section>
 
         <section class="portal-section" id="videos" aria-labelledby="videos-title">
-          <h2 class="portal-section__title" id="videos-title">Videos</h2>
+          <h2 class="portal-section__title" id="videos-title" data-i18n="portal.videos">Videos</h2>
           <div class="grid grid--3">
             <article class="card video-card">
               <div class="video-card__thumb">
@@ -224,7 +226,7 @@
         </section>
 
         <section class="portal-section" id="manuals" aria-labelledby="manuals-title">
-          <h2 class="portal-section__title" id="manuals-title">Manuals</h2>
+          <h2 class="portal-section__title" id="manuals-title" data-i18n="portal.manuals">Manuals</h2>
           <div class="grid grid--3">
             <article class="card pdf-card">
               <div class="pdf-card__icon" aria-hidden="true">PDF</div>
@@ -232,7 +234,7 @@
                 In-Lab Operator Manual v3.2
               </h3>
               <p class="card__body" style="margin-bottom: 0">Installation, safety and daily operation.</p>
-              <a class="btn btn--secondary btn--sm" href="#">Download</a>
+              <a class="btn btn--secondary btn--sm" href="files/placeholder.pdf" download data-i18n="portal.download">Download</a>
             </article>
             <article class="card pdf-card">
               <div class="pdf-card__icon" aria-hidden="true">PDF</div>
@@ -242,19 +244,19 @@
               <p class="card__body" style="margin-bottom: 0">
                 Preventive maintenance schedule and spare parts.
               </p>
-              <a class="btn btn--secondary btn--sm" href="#">Download</a>
+              <a class="btn btn--secondary btn--sm" href="files/placeholder.pdf" download data-i18n="portal.download">Download</a>
             </article>
             <article class="card pdf-card">
               <div class="pdf-card__icon" aria-hidden="true">PDF</div>
-              <h3 class="card__title" style="font-size: var(--text-base)">Safety data sheet — diamond sensor head</h3>
+              <h3 class="card__title" style="font-size: var(--text-base)">Safety data sheet - diamond sensor head</h3>
               <p class="card__body" style="margin-bottom: 0">Handling and storage requirements.</p>
-              <a class="btn btn--secondary btn--sm" href="#">Download</a>
+              <a class="btn btn--secondary btn--sm" href="files/placeholder.pdf" download data-i18n="portal.download">Download</a>
             </article>
           </div>
         </section>
 
         <section class="portal-section" id="software" aria-labelledby="software-title">
-          <h2 class="portal-section__title" id="software-title">Software</h2>
+          <h2 class="portal-section__title" id="software-title" data-i18n="portal.software">Software</h2>
           <div class="grid grid--2">
             <article class="card pdf-card">
               <div class="pdf-card__icon" aria-hidden="true">ZIP</div>
@@ -264,7 +266,7 @@
               <p class="card__body" style="margin-bottom: 0">
                 macOS &amp; Windows installers. Requires active support contract.
               </p>
-              <a class="btn btn--secondary btn--sm" href="#">Download</a>
+              <a class="btn btn--secondary btn--sm" href="files/placeholder.pdf" download data-i18n="portal.download">Download</a>
             </article>
             <article class="card pdf-card">
               <div class="pdf-card__icon" aria-hidden="true">PDF</div>
@@ -274,7 +276,7 @@
               <p class="card__body" style="margin-bottom: 0">
                 Changelog for 4.0 → 4.1 including reconstruction improvements.
               </p>
-              <a class="btn btn--secondary btn--sm" href="#">Download</a>
+              <a class="btn btn--secondary btn--sm" href="files/placeholder.pdf" download data-i18n="portal.download">Download</a>
             </article>
           </div>
         </section>
@@ -284,12 +286,12 @@
     <footer class="site-footer">
       <div class="container site-footer__inner">
         <p class="site-footer__brand" data-i18n="footer.brand">
-          © QuantumDiamonds — Concept by AccellionX
+          © QuantumDiamonds | Concept by AccellionX
         </p>
         <nav class="site-footer__links" aria-label="Footer">
-          <a href="#" data-i18n="footer.imprint">Imprint</a>
-          <a href="#" data-i18n="footer.privacy">Privacy</a>
-          <a href="https://www.linkedin.com/" data-i18n="footer.linkedin" rel="noopener noreferrer"
+          <a href="imprint.html" data-i18n="footer.imprint">Imprint</a>
+          <a href="privacy.html" data-i18n="footer.privacy">Privacy</a>
+          <a href="https://www.linkedin.com/company/quantumdiamonds/" data-i18n="footer.linkedin" rel="noopener noreferrer"
             >LinkedIn</a
           >
         </nav>

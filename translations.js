@@ -1,4 +1,4 @@
-/* QuantumDiamonds concept — UI translations (EN, KO, JA, zh-TW) */
+/* QuantumDiamonds concept | UI translations (EN, KO, JA, zh-TW) */
 
 window.QD_TRANSLATIONS = {
   en: {
@@ -15,7 +15,7 @@ window.QD_TRANSLATIONS = {
     /* Hero */
     "hero.title": "See inside the chip. Localize semiconductor defects with quantum sensing.",
     "hero.subtext":
-      "Non-destructive magnetic field imaging with diamond quantum sensors — pinpoint current paths and failure sites at nanoscale resolution.",
+      "Non-destructive magnetic field imaging with diamond quantum sensors, pinpoint current paths and failure sites at nanoscale resolution.",
     "hero.cta.quote": "Request a quote",
     "hero.cta.demo": "Book an onsite demo",
 
@@ -26,7 +26,7 @@ window.QD_TRANSLATIONS = {
     /* Sections */
     "how.eyebrow": "Process",
     "how.title": "How it works",
-    "how.lead": "Three steps from mounted device to localized fault — without destructive deprocessing.",
+    "how.lead": "Three steps from mounted device to localized fault, without destructive deprocessing.",
     "how.step1.title": "Place the chip",
     "how.step1.body":
       "Mount the device under test. No special sample preparation or vacuum chamber required.",
@@ -52,7 +52,7 @@ window.QD_TRANSLATIONS = {
 
     "apps.eyebrow": "Use cases",
     "apps.title": "Applications",
-    "apps.lead": "From advanced packaging to power devices — one sensing platform across critical FA workflows.",
+    "apps.lead": "From advanced packaging to power devices, one sensing platform across critical FA workflows.",
     "apps.fa.title": "Failure analysis",
     "apps.fa.body": "Localize shorts, opens and leakage paths without destructive cross-sectioning.",
     "apps.packaging.title": "Advanced packaging",
@@ -66,6 +66,7 @@ window.QD_TRANSLATIONS = {
     "pubs.title": "Publications and application notes",
     "pubs.lead": "Technical papers and notes from our applications team.",
     "pubs.read": "Read",
+    "news.readmore": "Read more",
 
     "news.eyebrow": "Company",
     "news.title": "Newsroom",
@@ -86,11 +87,29 @@ window.QD_TRANSLATIONS = {
     "contact.interest.demo": "Demo",
     "contact.interest.partnership": "Partnership",
     "contact.submit": "Send message",
+    "contact.sent": "Sent, thank you",
 
     "footer.imprint": "Imprint",
     "footer.privacy": "Privacy",
     "footer.linkedin": "LinkedIn",
-    "footer.brand": "© QuantumDiamonds — Concept by AccellionX"
+    "footer.brand": "© QuantumDiamonds | Concept by AccellionX",
+    "footer.design": "Design system",
+    "nav.menu": "Open menu",
+    "nav.language": "Language",
+    "nav.signout": "Sign out",
+
+    "portal.login.title": "Sign in",
+    "portal.login.note": "Demo: enter any email to preview the customer area.",
+    "portal.login.submit": "Sign in",
+    "portal.login.email": "Email",
+    "portal.login.password": "Password",
+    "portal.badge": "Private area, not indexed by search engines",
+    "portal.library": "Library",
+    "portal.notes": "Application notes",
+    "portal.videos": "Videos",
+    "portal.manuals": "Manuals",
+    "portal.software": "Software",
+    "portal.download": "Download"
   },
 
   ko: {
@@ -105,7 +124,7 @@ window.QD_TRANSLATIONS = {
 
     "hero.title": "칩 내부를 보세요. 양자 센싱으로 반도체 결함을 국소화합니다.",
     "hero.subtext":
-      "다이아몬드 양자 센서를 이용한 비파괴 자기장 이미징 — 나노스케일 해상도로 전류 경로와 고장 지점을 정확히 찾아냅니다.",
+      "다이아몬드 양자 센서를 이용한 비파괴 자기장 이미징, 나노스케일 해상도로 전류 경로와 고장 지점을 정확히 찾아냅니다.",
     "hero.cta.quote": "견적 요청",
     "hero.cta.demo": "현장 데모 예약",
 
@@ -114,7 +133,7 @@ window.QD_TRANSLATIONS = {
 
     "how.eyebrow": "프로세스",
     "how.title": "작동 방식",
-    "how.lead": "마운트된 디바이스에서 국소화된 결함까지 세 단계 — 파괴적 디프로세싱 없이.",
+    "how.lead": "마운트된 디바이스에서 국소화된 결함까지 세 단계, 파괴적 디프로세싱 없이.",
     "how.step1.title": "칩 배치",
     "how.step1.body": "피시험 디바이스를 마운트합니다. 특수 시료 준비나 진공 챔버가 필요하지 않습니다.",
     "how.step2.title": "자기장 이미징",
@@ -135,7 +154,7 @@ window.QD_TRANSLATIONS = {
 
     "apps.eyebrow": "활용 사례",
     "apps.title": "응용 분야",
-    "apps.lead": "첨단 패키징부터 전력 소자까지 — 핵심 FA 워크플로를 아우르는 하나의 센싱 플랫폼.",
+    "apps.lead": "첨단 패키징부터 전력 소자까지, 핵심 FA 워크플로를 아우르는 하나의 센싱 플랫폼.",
     "apps.fa.title": "고장 분석",
     "apps.fa.body": "파괴적 단면 분석 없이 쇼트, 오픈, 누설 경로를 국소화합니다.",
     "apps.packaging.title": "첨단 패키징",
@@ -149,6 +168,7 @@ window.QD_TRANSLATIONS = {
     "pubs.title": "논문 및 애플리케이션 노트",
     "pubs.lead": "애플리케이션 팀의 기술 논문과 노트.",
     "pubs.read": "읽기",
+    "news.readmore": "더 보기",
 
     "news.eyebrow": "회사",
     "news.title": "뉴스룸",
@@ -169,11 +189,29 @@ window.QD_TRANSLATIONS = {
     "contact.interest.demo": "데모",
     "contact.interest.partnership": "파트너십",
     "contact.submit": "메시지 보내기",
+    "contact.sent": "전송됨, 감사합니다",
 
     "footer.imprint": "법적 고지",
     "footer.privacy": "개인정보",
     "footer.linkedin": "LinkedIn",
-    "footer.brand": "© QuantumDiamonds — AccellionX 컨셉"
+    "footer.brand": "© QuantumDiamonds | AccellionX 컨셉",
+    "footer.design": "디자인 시스템",
+    "nav.menu": "메뉴 열기",
+    "nav.language": "언어",
+    "nav.signout": "로그아웃",
+
+    "portal.login.title": "로그인",
+    "portal.login.note": "데모: 고객 영역을 미리 보려면 아무 이메이나 입력하세요.",
+    "portal.login.submit": "로그인",
+    "portal.login.email": "이메일",
+    "portal.login.password": "비밀번호",
+    "portal.badge": "비공개 영역, 검색 엔진에 색인되지 않음",
+    "portal.library": "라이브러리",
+    "portal.notes": "애플리케이션 노트",
+    "portal.videos": "동영상",
+    "portal.manuals": "매뉴얼",
+    "portal.software": "소프트웨어",
+    "portal.download": "다운로드"
   },
 
   ja: {
@@ -188,7 +226,7 @@ window.QD_TRANSLATIONS = {
 
     "hero.title": "チップの内部を見る。量子センシングで半導体欠陥を局在化。",
     "hero.subtext":
-      "ダイヤモンド量子センサーによる非破壊磁場イメージング — ナノスケール分解能で電流経路と故障箇所を特定します。",
+      "ダイヤモンド量子センサーによる非破壊磁場イメージング。ナノスケール分解能で電流経路と故障箇所を特定します。",
     "hero.cta.quote": "見積もりを依頼",
     "hero.cta.demo": "現地デモを予約",
 
@@ -197,7 +235,7 @@ window.QD_TRANSLATIONS = {
 
     "how.eyebrow": "プロセス",
     "how.title": "仕組み",
-    "how.lead": "実装デバイスから局在化した故障まで、3ステップ — 破壊的なデプロセシングなし。",
+    "how.lead": "実装デバイスから局在化した故障まで、3ステップ。破壊的なデプロセシングなし。",
     "how.step1.title": "チップを配置",
     "how.step1.body": "被試験デバイスをマウント。特別な試料準備や真空チャンバーは不要です。",
     "how.step2.title": "磁場をイメージング",
@@ -218,7 +256,7 @@ window.QD_TRANSLATIONS = {
 
     "apps.eyebrow": "ユースケース",
     "apps.title": "アプリケーション",
-    "apps.lead": "先端パッケージングからパワーデバイスまで — 重要なFAワークフローを横断する一つのセンシングプラットフォーム。",
+    "apps.lead": "先端パッケージングからパワーデバイスまで、重要なFAワークフローを横断する一つのセンシングプラットフォーム。",
     "apps.fa.title": "故障解析",
     "apps.fa.body": "破壊的な断面加工なしでショート、オープン、リーク経路を局在化。",
     "apps.packaging.title": "先端パッケージング",
@@ -232,6 +270,7 @@ window.QD_TRANSLATIONS = {
     "pubs.title": "論文・アプリケーションノート",
     "pubs.lead": "アプリケーションチームによる技術論文とノート。",
     "pubs.read": "読む",
+    "news.readmore": "続きを読む",
 
     "news.eyebrow": "会社",
     "news.title": "ニュースルーム",
@@ -252,11 +291,29 @@ window.QD_TRANSLATIONS = {
     "contact.interest.demo": "デモ",
     "contact.interest.partnership": "パートナーシップ",
     "contact.submit": "送信",
+    "contact.sent": "送信しました。ありがとうございます",
 
     "footer.imprint": "インプリント",
     "footer.privacy": "プライバシー",
     "footer.linkedin": "LinkedIn",
-    "footer.brand": "© QuantumDiamonds — AccellionXコンセプト"
+    "footer.brand": "© QuantumDiamonds | AccellionXコンセプト",
+    "footer.design": "デザインシステム",
+    "nav.menu": "メニューを開く",
+    "nav.language": "言語",
+    "nav.signout": "サインアウト",
+
+    "portal.login.title": "サインイン",
+    "portal.login.note": "デモ: 任意のメールを入力して顧客エリアをプレビューできます。",
+    "portal.login.submit": "サインイン",
+    "portal.login.email": "メール",
+    "portal.login.password": "パスワード",
+    "portal.badge": "非公開エリア。検索エンジンにはインデックスされません",
+    "portal.library": "ライブラリ",
+    "portal.notes": "アプリケーションノート",
+    "portal.videos": "動画",
+    "portal.manuals": "マニュアル",
+    "portal.software": "ソフトウェア",
+    "portal.download": "ダウンロード"
   },
 
   "zh-TW": {
@@ -271,7 +328,7 @@ window.QD_TRANSLATIONS = {
 
     "hero.title": "看見晶片內部。以量子感測定位半導體缺陷。",
     "hero.subtext":
-      "鑽石量子感測器的非破壞性磁場成像 — 以奈米級解析度精準找出電流路徑與故障位置。",
+      "鑽石量子感測器的非破壞性磁場成像，以奈米級解析度精準找出電流路徑與故障位置。",
     "hero.cta.quote": "索取報價",
     "hero.cta.demo": "預約現場示範",
 
@@ -280,7 +337,7 @@ window.QD_TRANSLATIONS = {
 
     "how.eyebrow": "流程",
     "how.title": "運作方式",
-    "how.lead": "從裝置裝載到缺陷定位，三個步驟 — 無需破壞性去製程。",
+    "how.lead": "從裝置裝載到缺陷定位，三個步驟，無需破壞性去製程。",
     "how.step1.title": "放置晶片",
     "how.step1.body": "裝載待測裝置。無需特殊樣品製備或真空腔體。",
     "how.step2.title": "磁場成像",
@@ -301,7 +358,7 @@ window.QD_TRANSLATIONS = {
 
     "apps.eyebrow": "應用情境",
     "apps.title": "應用",
-    "apps.lead": "從先進封裝到功率元件 — 一個感測平台涵蓋關鍵 FA 流程。",
+    "apps.lead": "從先進封裝到功率元件，一個感測平台涵蓋關鍵 FA 流程。",
     "apps.fa.title": "失效分析",
     "apps.fa.body": "無需破壞性剖面即可定位短路、開路與漏電路徑。",
     "apps.packaging.title": "先進封裝",
@@ -315,6 +372,7 @@ window.QD_TRANSLATIONS = {
     "pubs.title": "論文與應用說明",
     "pubs.lead": "應用團隊的技術論文與說明文件。",
     "pubs.read": "閱讀",
+    "news.readmore": "閱讀更多",
 
     "news.eyebrow": "公司",
     "news.title": "新聞中心",
@@ -335,11 +393,29 @@ window.QD_TRANSLATIONS = {
     "contact.interest.demo": "示範",
     "contact.interest.partnership": "合作夥伴",
     "contact.submit": "送出訊息",
+    "contact.sent": "已送出，謝謝",
 
     "footer.imprint": "法律聲明",
     "footer.privacy": "隱私權",
     "footer.linkedin": "LinkedIn",
-    "footer.brand": "© QuantumDiamonds — AccellionX 概念稿"
+    "footer.brand": "© QuantumDiamonds | AccellionX 概念稿",
+    "footer.design": "設計系統",
+    "nav.menu": "開啟選單",
+    "nav.language": "語言",
+    "nav.signout": "登出",
+
+    "portal.login.title": "登入",
+    "portal.login.note": "示範：輸入任意電子郵件即可預覽客戶專區。",
+    "portal.login.submit": "登入",
+    "portal.login.email": "電子郵件",
+    "portal.login.password": "密碼",
+    "portal.badge": "私人區域，不會被搜尋引擎索引",
+    "portal.library": "資源庫",
+    "portal.notes": "應用說明",
+    "portal.videos": "影片",
+    "portal.manuals": "手冊",
+    "portal.software": "軟體",
+    "portal.download": "下載"
   }
 };
 
@@ -354,5 +430,5 @@ window.QD_HTML_LANG = {
   en: "en",
   ko: "ko",
   ja: "ja",
-  "zh-TW": "zh-Hant"
+  "zh-TW": "zh-TW"
 };
