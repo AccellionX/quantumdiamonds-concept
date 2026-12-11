@@ -6,8 +6,6 @@
   var STORAGE_KEY = "qd-lang";
   var DEFAULT_LANG = "en";
 
-  /* ---------- Language ---------- */
-
   function getLang() {
     var stored = localStorage.getItem(STORAGE_KEY);
     if (stored && window.QD_TRANSLATIONS[stored]) return stored;
@@ -26,8 +24,34 @@
   function setLang(lang) {
     if (!window.QD_TRANSLATIONS[lang]) return;
     localStorage.setItem(STORAGE_KEY, lang);
-    applyTranslations(lang);
-    updateLangSwitcher(lang);
+
+    var reduced =
+      window.QD_MOTION && window.QD_MOTION.reduced
+        ? true
+        : window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    var root = document.getElementById("main") || document.body;
+
+    function apply() {
+      applyTranslations(lang);
+      updateLangSwitcher(lang);
+      if (window.QD_MOTION && typeof window.QD_MOTION.onLangChange === "function") {
+        window.QD_MOTION.onLangChange();
+      }
+    }
+
+    if (!reduced && window.gsap && root) {
+      gsap.to(root, {
+        opacity: 0.28,
+        duration: 0.14,
+        ease: "power1.out",
+        onComplete: function () {
+          apply();
+          gsap.to(root, { opacity: 1, duration: 0.28, ease: "power2.out" });
+        }
+      });
+    } else {
+      apply();
+    }
   }
 
   function applyTranslations(lang) {
@@ -67,7 +91,6 @@
       toggle.setAttribute("aria-expanded", "false");
     });
 
-    /* Current language only in the toggle; other options in the menu */
     document.querySelectorAll("[data-lang]").forEach(function (btn) {
       var isCurrent = btn.getAttribute("data-lang") === lang;
       btn.hidden = isCurrent;
@@ -87,9 +110,7 @@
         var open = menu.classList.toggle("is-open");
         toggle.setAttribute("aria-expanded", open ? "true" : "false");
         document.querySelectorAll("[data-lang-menu]").forEach(function (other) {
-          if (other !== menu) {
-            other.classList.remove("is-open");
-          }
+          if (other !== menu) other.classList.remove("is-open");
         });
       });
 
@@ -116,8 +137,6 @@
     });
   }
 
-  /* ---------- Mobile nav ---------- */
-
   function initNavToggle() {
     var toggle = document.querySelector("[data-nav-toggle]");
     var nav = document.querySelector("[data-nav]");
@@ -138,105 +157,6 @@
     });
   }
 
-  /* ---------- Hero field-line canvas ---------- */
-
-  function initHeroCanvas() {
-    var canvas = document.getElementById("hero-canvas");
-    if (!canvas) return;
-
-    var ctx = canvas.getContext("2d");
-    var lines = [];
-    var raf = 0;
-    var reducedMedia =
-      window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)");
-    var reduced = reducedMedia && reducedMedia.matches;
-
-    function resize() {
-      var parent = canvas.parentElement;
-      var dpr = Math.min(window.devicePixelRatio || 1, 2);
-      canvas.width = Math.max(1, parent.clientWidth) * dpr;
-      canvas.height = Math.max(1, parent.clientHeight) * dpr;
-      canvas.style.width = parent.clientWidth + "px";
-      canvas.style.height = parent.clientHeight + "px";
-      ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
-      buildLines(parent.clientWidth, parent.clientHeight);
-    }
-
-    function buildLines(w, h) {
-      lines = [];
-      var count = Math.max(10, Math.floor(w / 90));
-      for (var i = 0; i < count; i++) {
-        lines.push({
-          x: count === 1 ? w / 2 : (w / (count - 1)) * i + (Math.random() - 0.5) * 16,
-          phase: Math.random() * Math.PI * 2,
-          amp: 14 + Math.random() * 28,
-          freq: 0.004 + Math.random() * 0.005,
-          speed: 0.006 + Math.random() * 0.01,
-          alpha: 0.06 + Math.random() * 0.12
-        });
-      }
-    }
-
-    function draw(t) {
-      var w = canvas.clientWidth;
-      var h = canvas.clientHeight;
-      ctx.clearRect(0, 0, w, h);
-
-      ctx.strokeStyle = "rgba(34, 211, 238, 0.04)";
-      ctx.lineWidth = 1;
-      var step = 48;
-      for (var gx = 0; gx <= w; gx += step) {
-        ctx.beginPath();
-        ctx.moveTo(gx, 0);
-        ctx.lineTo(gx, h);
-        ctx.stroke();
-      }
-      for (var gy = 0; gy <= h; gy += step) {
-        ctx.beginPath();
-        ctx.moveTo(0, gy);
-        ctx.lineTo(w, gy);
-        ctx.stroke();
-      }
-
-      var time = reduced ? 0 : t * 0.001;
-      lines.forEach(function (line) {
-        ctx.beginPath();
-        ctx.strokeStyle = "rgba(34, 211, 238," + line.alpha + ")";
-        ctx.lineWidth = 1.25;
-        for (var y = 0; y <= h; y += 4) {
-          var x =
-            line.x +
-            Math.sin(y * line.freq + line.phase + time * line.speed * 60) * line.amp +
-            Math.sin(y * line.freq * 0.4 + time) * (line.amp * 0.35);
-          if (y === 0) ctx.moveTo(x, y);
-          else ctx.lineTo(x, y);
-        }
-        ctx.stroke();
-      });
-
-      if (!reduced) {
-        raf = requestAnimationFrame(draw);
-      }
-    }
-
-    function start() {
-      cancelAnimationFrame(raf);
-      resize();
-      raf = requestAnimationFrame(draw);
-    }
-
-    start();
-    window.addEventListener("resize", start);
-    if (reducedMedia && reducedMedia.addEventListener) {
-      reducedMedia.addEventListener("change", function (e) {
-        reduced = e.matches;
-        start();
-      });
-    }
-  }
-
-  /* ---------- Contact intent (quote / demo) ---------- */
-
   function setContactInterest(value) {
     var interest = document.getElementById("contact-interest");
     if (!interest || !value) return;
@@ -245,11 +165,8 @@
 
   function applyContactHash() {
     var hash = window.location.hash;
-    if (hash === "#contact-quote") {
-      setContactInterest("quote");
-    } else if (hash === "#contact-demo") {
-      setContactInterest("demo");
-    }
+    if (hash === "#contact-quote") setContactInterest("quote");
+    else if (hash === "#contact-demo") setContactInterest("demo");
   }
 
   function initContactIntents() {
@@ -267,19 +184,17 @@
     window.addEventListener("hashchange", applyContactHash);
   }
 
-  /* ---------- Portal login (demo) ---------- */
-
   function initPortalLogin() {
     var form = document.getElementById("portal-login-form");
     if (!form) return;
-
     form.addEventListener("submit", function (e) {
       e.preventDefault();
-      window.location.href = "portal.html";
+      document.documentElement.classList.add("page-leaving");
+      setTimeout(function () {
+        window.location.href = "portal.html";
+      }, 180);
     });
   }
-
-  /* ---------- Contact form (demo) ---------- */
 
   function initContactForm() {
     var form = document.getElementById("contact-form");
@@ -299,12 +214,11 @@
           btn.textContent = original;
           btn.disabled = false;
           applyTranslations(getLang());
+          if (window.QD_MOTION && window.QD_MOTION.onLangChange) window.QD_MOTION.onLangChange();
         }
       }, 2200);
     });
   }
-
-  /* ---------- Init ---------- */
 
   document.addEventListener("DOMContentLoaded", function () {
     var lang = getLang();
@@ -312,9 +226,10 @@
     updateLangSwitcher(lang);
     initLangSwitcher();
     initNavToggle();
-    initHeroCanvas();
     initContactIntents();
     initPortalLogin();
     initContactForm();
   });
+
+  window.QD_I18N = { getLang: getLang, t: t, setLang: setLang };
 })();

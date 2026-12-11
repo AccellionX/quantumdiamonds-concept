@@ -18,6 +18,7 @@ window.QD_TRANSLATIONS = {
       "Non-destructive magnetic field imaging with diamond quantum sensors, pinpoint current paths and failure sites at nanoscale resolution.",
     "hero.cta.quote": "Request a quote",
     "hero.cta.demo": "Book an onsite demo",
+    "hero.fault": "Fault localized: 2.3 µm",
 
     /* Proof */
     "proof.chipmakers": "Engaged with 9 of the world's 10 largest chipmakers",
@@ -156,6 +157,7 @@ window.QD_TRANSLATIONS = {
       "다이아몬드 양자 센서를 이용한 비파괴 자기장 이미징, 나노스케일 해상도로 전류 경로와 고장 지점을 정확히 찾아냅니다.",
     "hero.cta.quote": "견적 요청",
     "hero.cta.demo": "현장 데모 예약",
+    "hero.fault": "결함 국소화: 2.3 µm",
 
     "proof.chipmakers": "세계 10대 반도체 기업 중 9곳과 협업",
     "proof.locations": "뮌헨, 서니베일, 신주에 시스템 설치",
@@ -287,6 +289,7 @@ window.QD_TRANSLATIONS = {
       "ダイヤモンド量子センサーによる非破壊磁場イメージング。ナノスケール分解能で電流経路と故障箇所を特定します。",
     "hero.cta.quote": "見積もりを依頼",
     "hero.cta.demo": "現地デモを予約",
+    "hero.fault": "欠陥を局在化: 2.3 µm",
 
     "proof.chipmakers": "世界の半導体大手10社中9社と協業",
     "proof.locations": "ミュンヘン、サニーベール、新竹にシステム導入",
@@ -418,6 +421,7 @@ window.QD_TRANSLATIONS = {
       "鑽石量子感測器的非破壞性磁場成像，以奈米級解析度精準找出電流路徑與故障位置。",
     "hero.cta.quote": "索取報價",
     "hero.cta.demo": "預約現場示範",
+    "hero.fault": "缺陷定位：2.3 µm",
 
     "proof.chipmakers": "已與全球十大晶片廠中的九家合作",
     "proof.locations": "系統已安裝於慕尼黑、桑尼維爾與新竹",
