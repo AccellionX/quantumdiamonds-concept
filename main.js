@@ -58,7 +58,7 @@
   function updateLangSwitcher(lang) {
     document.querySelectorAll("[data-lang-current]").forEach(function (label) {
       if (window.QD_LANG_LABELS) {
-        label.textContent = window.QD_LANG_LABELS[lang] || lang;
+        label.textContent = (window.QD_LANG_LABELS[lang] || lang) + " ▾";
       }
     });
 

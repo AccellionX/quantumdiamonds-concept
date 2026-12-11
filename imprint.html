@@ -25,7 +25,7 @@
           <span></span>
         </button>
         <nav class="nav" data-nav aria-label="Primary">
-                    <a class="nav__link" href="index.html#products" data-i18n="nav.product">Product</a>
+          <a class="nav__link" href="index.html#products" data-i18n="nav.product">Product</a>
           <a class="nav__link" href="index.html#applications" data-i18n="nav.applications">Applications</a>
           <a class="nav__link" href="index.html#publications" data-i18n="nav.publications">Publications</a>
           <a class="nav__link" href="index.html#about" data-i18n="nav.about">About</a>
@@ -43,7 +43,7 @@
                 data-i18n-aria="nav.language"
                 aria-label="Language"
               >
-                <span data-lang-current>EN</span>
+                <span data-lang-current>EN ▾</span>
               </button>
               <div class="lang-switcher__menu" data-lang-menu role="listbox">
                 <button class="lang-switcher__option" type="button" data-lang="en" role="option">EN</button>
@@ -60,8 +60,8 @@
 
     <main id="main" class="section">
       <div class="container" style="max-width: 720px">
-        <h1 class="section__title">Imprint</h1>
-        <p class="section__lead" style="margin-bottom: var(--space-8)">
+        <h1 class="section__title" data-i18n="imprint.title">Imprint</h1>
+        <p class="section__lead" style="margin-bottom: var(--space-8)" data-i18n="imprint.lead">
           Legal notice placeholder for this AccellionX concept demo. Not the official QuantumDiamonds
           imprint.
         </p>
@@ -70,7 +70,7 @@
           Munich, Germany<br />
           <a href="https://qd-st.com">qd-st.com</a>
         </p>
-        <p class="text-muted">
+        <p class="text-muted" data-i18n="imprint.body">
           This website is a design concept created by AccellionX and is not affiliated with or
           endorsed as the live corporate site.
         </p>
@@ -93,7 +93,7 @@
       </div>
     </footer>
 
-    <script src="translations.js"></script>
-    <script src="main.js"></script>
+    <script src="translations.js?v=3"></script>
+    <script src="main.js?v=3"></script>
   </body>
 </html>

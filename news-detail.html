@@ -43,7 +43,7 @@
                 data-i18n-aria="nav.language"
                 aria-label="Language"
               >
-                <span data-lang-current>EN</span>
+                <span data-lang-current>EN ▾</span>
               </button>
               <div class="lang-switcher__menu" data-lang-menu role="listbox">
                 <button class="lang-switcher__option" type="button" data-lang="en" role="option">EN</button>
@@ -68,12 +68,12 @@
           Series B funding accelerates In-Line development and expands global applications support
           across Asia and North America.
         </p>
-        <p class="text-muted" style="margin-bottom: var(--space-8)">
+        <p class="text-muted" style="margin-bottom: var(--space-8)" data-i18n="news.detail.body">
           This is a placeholder news article for the AccellionX concept demo. QuantumDiamonds will use
           the round to scale manufacturing of In-Lab systems, advance wafer-level In-Line inspection,
           and grow customer success teams in Munich, Sunnyvale and Hsinchu.
         </p>
-        <a class="btn btn--secondary" href="index.html#newsroom">Back to newsroom</a>
+        <a class="btn btn--secondary" href="index.html#newsroom" data-i18n="news.back">Back to newsroom</a>
       </div>
     </main>
 
@@ -93,36 +93,61 @@
       </div>
     </footer>
 
-    <script src="translations.js"></script>
-    <script src="main.js"></script>
+    <script src="translations.js?v=3"></script>
+    <script src="main.js?v=3"></script>
     <script>
       (function () {
+        function dict() {
+          var lang = localStorage.getItem("qd-lang") || "en";
+          return (window.QD_TRANSLATIONS && (window.QD_TRANSLATIONS[lang] || window.QD_TRANSLATIONS.en)) || {};
+        }
+        function tr(key, fallback) {
+          var d = dict();
+          return d[key] != null ? d[key] : fallback;
+        }
         var articles = {
           "series-b": {
             meta: "July 2026",
+            titleKey: "news.seriesb.title",
+            leadKey: "news.seriesb.body",
             title: "QuantumDiamonds raises €91M to scale quantum-based chip inspection",
             lead:
               "Series B funding accelerates In-Line development and expands global applications support across Asia and North America."
           },
           "hsinchu-lab": {
             meta: "April 2026",
-            title: "Hsinchu applications lab opens for Taiwanese customers",
-            lead: "On-site demos and sample evaluation now available at our new Taiwan facility."
+            titleKey: "news.hsinchu.title",
+            leadKey: "news.hsinchu.body",
+            title: "First Asian system installed in Hsinchu, Taiwan",
+            lead:
+              "Our first system in Asia is now running in Hsinchu, supporting on-site demos and sample evaluation for customers in Taiwan."
           },
           "sunnyvale-ship": {
             meta: "December 2025",
+            titleKey: "news.sunnyvale.title",
+            leadKey: "news.sunnyvale.body",
             title: "In-Lab system ships to first US semiconductor customer",
             lead:
               "Sunnyvale installation marks QuantumDiamonds' first commercial deployment in North America."
           }
         };
-        var id = new URLSearchParams(window.location.search).get("id");
-        var article = articles[id];
-        if (!article) return;
-        document.getElementById("news-meta").textContent = article.meta;
-        document.getElementById("news-title").textContent = article.title;
-        document.getElementById("news-lead").textContent = article.lead;
-        document.title = article.title + " | QuantumDiamonds";
+        function applyArticle() {
+          var id = new URLSearchParams(window.location.search).get("id");
+          var article = articles[id] || articles["series-b"];
+          var title = tr(article.titleKey, article.title);
+          var lead = tr(article.leadKey, article.lead);
+          document.getElementById("news-meta").textContent = article.meta;
+          document.getElementById("news-title").textContent = title;
+          document.getElementById("news-lead").textContent = lead;
+          document.title = title + " | QuantumDiamonds";
+        }
+        applyArticle();
+        window.addEventListener("storage", applyArticle);
+        document.querySelectorAll("[data-lang]").forEach(function (btn) {
+          btn.addEventListener("click", function () {
+            setTimeout(applyArticle, 0);
+          });
+        });
       })();
     </script>
   </body>

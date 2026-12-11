@@ -66,11 +66,40 @@ window.QD_TRANSLATIONS = {
     "pubs.title": "Publications and application notes",
     "pubs.lead": "Technical papers and notes from our applications team.",
     "pubs.read": "Read",
+    "pubs.back": "Back to publications",
+    "pubs.download": "Download PDF",
+    "pubs.detail.body":
+      "Diamond quantum sensors map current-induced magnetic fields through opaque packaging layers, helping failure analysis teams localize shorts without destructive deprocessing. This note outlines a practical In-Lab workflow from sample mount to reconstructed current paths.",
     "news.readmore": "Read more",
+    "news.back": "Back to newsroom",
+    "news.detail.body":
+      "This is a placeholder news article for the AccellionX concept demo. QuantumDiamonds will use the round to scale manufacturing of In-Lab systems, advance wafer-level In-Line inspection, and grow customer success teams in Munich, Sunnyvale and Hsinchu.",
+    "news.hsinchu.title": "First Asian system installed in Hsinchu, Taiwan",
+    "news.hsinchu.body":
+      "Our first system in Asia is now running in Hsinchu, supporting on-site demos and sample evaluation for customers in Taiwan.",
+    "news.seriesb.title": "QuantumDiamonds raises €91M to scale quantum-based chip inspection",
+    "news.seriesb.body":
+      "Series B funding accelerates In-Line development and expands global applications support across Asia and North America.",
+    "news.sunnyvale.title": "In-Lab system ships to first US semiconductor customer",
+    "news.sunnyvale.body":
+      "Sunnyvale installation marks QuantumDiamonds' first commercial deployment in North America.",
 
     "news.eyebrow": "Company",
     "news.title": "Newsroom",
     "news.lead": "Latest announcements from QuantumDiamonds.",
+
+    "imprint.title": "Imprint",
+    "imprint.lead":
+      "Legal notice placeholder for this AccellionX concept demo. Not the official QuantumDiamonds imprint.",
+    "imprint.body":
+      "This website is a design concept created by AccellionX and is not affiliated with or endorsed as the live corporate site.",
+    "privacy.title": "Privacy",
+    "privacy.lead":
+      "Privacy policy placeholder for this AccellionX concept demo. Not the official QuantumDiamonds privacy policy.",
+    "privacy.body1":
+      "This static demo does not collect or store personal data. Contact form and portal login submissions are simulated in the browser only and are not sent to a server.",
+    "privacy.body2":
+      "For the live product site, refer to the official privacy notice published by QuantumDiamonds GmbH.",
 
     "careers.title": "We're doubling our engineering team",
     "careers.body": "Join us in Munich to build the next generation of quantum sensing instruments.",
@@ -168,11 +197,40 @@ window.QD_TRANSLATIONS = {
     "pubs.title": "논문 및 애플리케이션 노트",
     "pubs.lead": "애플리케이션 팀의 기술 논문과 노트.",
     "pubs.read": "읽기",
+    "pubs.back": "기술 자료로 돌아가기",
+    "pubs.download": "PDF 다운로드",
+    "pubs.detail.body":
+      "다이아몬드 양자 센서는 불투명 패키징 층을 통해 전류 유도 자기장을 매핑하여, 파괴적 디프로세싱 없이 쇼트를 국소화하도록 돕습니다. 이 노트는 시료 마운트부터 재구성된 전류 경로까지 In-Lab 실무 워크플로를 설명합니다.",
     "news.readmore": "더 보기",
+    "news.back": "뉴스룸으로 돌아가기",
+    "news.detail.body":
+      "AccellionX 컨셉 데모를 위한 플레이스홀더 뉴스 기사입니다. QuantumDiamonds는 이 라운드로 In-Lab 시스템 제조를 확대하고, 웨이퍼 레벨 In-Line 검사를 고도화하며, 뮌헨·서니베일·신주 고객 성공 팀을 확장합니다.",
+    "news.hsinchu.title": "아시아 첫 시스템, 대만 신주에 설치",
+    "news.hsinchu.body":
+      "아시아 첫 시스템이 신주에서 가동 중이며, 대만 고객을 위한 현장 데모와 시료 평가를 지원합니다.",
+    "news.seriesb.title": "QuantumDiamonds, 양자 기반 칩 검사 확대를 위해 9,100만 유로 유치",
+    "news.seriesb.body":
+      "시리즈 B 자금으로 In-Line 개발을 가속하고 아시아·북미 애플리케이션 지원을 확대합니다.",
+    "news.sunnyvale.title": "In-Lab 시스템, 미국 첫 반도체 고객사에 출하",
+    "news.sunnyvale.body":
+      "서니베일 설치는 QuantumDiamonds의 북미 첫 상용 배포를 의미합니다.",
 
     "news.eyebrow": "회사",
     "news.title": "뉴스룸",
     "news.lead": "QuantumDiamonds의 최신 소식.",
+
+    "imprint.title": "법적 고지",
+    "imprint.lead":
+      "AccellionX 컨셉 데모용 법적 고지 플레이스홀더입니다. 공식 QuantumDiamonds 임프린트가 아닙니다.",
+    "imprint.body":
+      "이 웹사이트는 AccellionX가 제작한 디자인 컨셉이며, 공식 기업 사이트와 제휴되거나 승인된 것이 아닙니다.",
+    "privacy.title": "개인정보",
+    "privacy.lead":
+      "AccellionX 컨셉 데모용 개인정보 처리방침 플레이스홀더입니다. 공식 QuantumDiamonds 개인정보 정책이 아닙니다.",
+    "privacy.body1":
+      "이 정적 데모는 개인정보를 수집하거나 저장하지 않습니다. 문의 양식과 포털 로그인은 브라우저에서만 시뮬레이션되며 서버로 전송되지 않습니다.",
+    "privacy.body2":
+      "실제 제품 사이트는 QuantumDiamonds GmbH가 게시한 공식 개인정보 고지를 참조하세요.",
 
     "careers.title": "엔지니어링 팀을 두 배로 확대합니다",
     "careers.body": "뮌헨에서 차세대 양자 센싱 장비를 함께 만드세요.",
@@ -270,11 +328,40 @@ window.QD_TRANSLATIONS = {
     "pubs.title": "論文・アプリケーションノート",
     "pubs.lead": "アプリケーションチームによる技術論文とノート。",
     "pubs.read": "読む",
+    "pubs.back": "技術資料に戻る",
+    "pubs.download": "PDFをダウンロード",
+    "pubs.detail.body":
+      "ダイヤモンド量子センサーは不透明なパッケージ層を通して電流誘起磁場をマッピングし、破壊的なデプロセシングなしでショートを局在化します。本ノートは試料マウントから再構成された電流経路までのIn-Lab実務ワークフローを示します。",
     "news.readmore": "続きを読む",
+    "news.back": "ニュースルームに戻る",
+    "news.detail.body":
+      "AccellionXコンセプトデモ用のプレースホルダー記事です。QuantumDiamondsはこのラウンドでIn-Labシステムの製造を拡大し、ウエハレベルIn-Line検査を進め、ミュンヘン・サニーベール・新竹のカスタマーサクセス体制を強化します。",
+    "news.hsinchu.title": "アジア初のシステムを台湾・新竹に設置",
+    "news.hsinchu.body":
+      "アジア初のシステムが新竹で稼働し、台湾のお客様向けに現地デモとサンプル評価を支援しています。",
+    "news.seriesb.title": "QuantumDiamonds、量子ベースのチップ検査拡大のため9,100万ユーロを調達",
+    "news.seriesb.body":
+      "シリーズB資金によりIn-Line開発を加速し、アジアおよび北米のアプリケーション支援を拡大します。",
+    "news.sunnyvale.title": "In-Labシステムが米国初の半導体顧客へ出荷",
+    "news.sunnyvale.body":
+      "サニーベールへの導入は、QuantumDiamondsの北米初の商用展開を示します。",
 
     "news.eyebrow": "会社",
     "news.title": "ニュースルーム",
     "news.lead": "QuantumDiamondsの最新発表。",
+
+    "imprint.title": "インプリント",
+    "imprint.lead":
+      "AccellionXコンセプトデモ用の法的表記プレースホルダーです。正式なQuantumDiamondsインプリントではありません。",
+    "imprint.body":
+      "本サイトはAccellionXが制作したデザインコンセプトであり、公式コーポレートサイトと提携または承認されたものではありません。",
+    "privacy.title": "プライバシー",
+    "privacy.lead":
+      "AccellionXコンセプトデモ用のプライバシーポリシープレースホルダーです。正式なQuantumDiamondsプライバシーポリシーではありません。",
+    "privacy.body1":
+      "この静的デモは個人データを収集・保存しません。お問い合わせフォームとポータルログインはブラウザ内でのみシミュレートされ、サーバーには送信されません。",
+    "privacy.body2":
+      "本番の製品サイトについては、QuantumDiamonds GmbHが公開する公式プライバシー通知をご参照ください。",
 
     "careers.title": "エンジニアリングチームを倍増します",
     "careers.body": "ミュンヘンで次世代の量子センシング装置を一緒に作りましょう。",
@@ -372,11 +459,40 @@ window.QD_TRANSLATIONS = {
     "pubs.title": "論文與應用說明",
     "pubs.lead": "應用團隊的技術論文與說明文件。",
     "pubs.read": "閱讀",
+    "pubs.back": "返回技術文獻",
+    "pubs.download": "下載 PDF",
+    "pubs.detail.body":
+      "鑽石量子感測器可穿透不透明封裝層繪製電流感應磁場，協助失效分析團隊在無需破壞性去製程的情況下定位短路。本說明概述從樣品裝載到重建電流路徑的 In-Lab 實務流程。",
     "news.readmore": "閱讀更多",
+    "news.back": "返回新聞中心",
+    "news.detail.body":
+      "這是 AccellionX 概念示範的新聞佔位內容。QuantumDiamonds 將以此輪資金擴大 In-Lab 系統製造、推進晶圓級 In-Line 檢測，並強化慕尼黑、桑尼維爾與新竹的客戶成功團隊。",
+    "news.hsinchu.title": "亞洲首套系統於台灣新竹安裝",
+    "news.hsinchu.body":
+      "我們在亞洲的首套系統已於新竹運行，支援台灣客戶的現場示範與樣品評估。",
+    "news.seriesb.title": "QuantumDiamonds 募資 9,100 萬歐元，擴大量子晶片檢測",
+    "news.seriesb.body":
+      "B 輪資金將加速 In-Line 開發，並擴大亞洲與北美的應用支援。",
+    "news.sunnyvale.title": "In-Lab 系統出貨至美國首家半導體客戶",
+    "news.sunnyvale.body":
+      "桑尼維爾安裝標誌著 QuantumDiamonds 在北美的首度商業部署。",
 
     "news.eyebrow": "公司",
     "news.title": "新聞中心",
     "news.lead": "QuantumDiamonds 最新公告。",
+
+    "imprint.title": "法律聲明",
+    "imprint.lead":
+      "AccellionX 概念示範用的法律聲明佔位內容。並非正式的 QuantumDiamonds 法律聲明。",
+    "imprint.body":
+      "本網站是 AccellionX 製作的設計概念，並非正式企業網站，亦未獲其背書或隸屬關係。",
+    "privacy.title": "隱私權",
+    "privacy.lead":
+      "AccellionX 概念示範用的隱私權政策佔位內容。並非正式的 QuantumDiamonds 隱私權政策。",
+    "privacy.body1":
+      "此靜態示範不會收集或儲存個人資料。聯絡表單與入口網站登入僅在瀏覽器中模擬，不會傳送至伺服器。",
+    "privacy.body2":
+      "正式產品網站請參閱 QuantumDiamonds GmbH 公布的官方隱私權聲明。",
 
     "careers.title": "我們正在將工程團隊擴大一倍",
     "careers.body": "加入慕尼黑團隊，打造新一代量子感測儀器。",

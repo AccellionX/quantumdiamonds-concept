@@ -43,7 +43,7 @@
                 data-i18n-aria="nav.language"
                 aria-label="Language"
               >
-                <span data-lang-current>EN</span>
+                <span data-lang-current>EN ▾</span>
               </button>
               <div class="lang-switcher__menu" data-lang-menu role="listbox">
                 <button class="lang-switcher__option" type="button" data-lang="en" role="option">EN</button>
@@ -66,14 +66,18 @@
           Placeholder publication page for the AccellionX concept demo. Full PDF content would appear
           here for customers and prospects.
         </p>
-        <p class="text-muted" style="margin-bottom: var(--space-8)">
+        <p class="text-muted" style="margin-bottom: var(--space-8)" data-i18n="pubs.detail.body">
           Diamond quantum sensors map current-induced magnetic fields through opaque packaging layers,
           helping failure analysis teams localize shorts without destructive deprocessing. This note
           outlines a practical In-Lab workflow from sample mount to reconstructed current paths.
         </p>
         <div class="btn-group">
-          <a class="btn btn--primary" href="files/placeholder.pdf" download>Download PDF</a>
-          <a class="btn btn--secondary" href="index.html#publications">Back to publications</a>
+          <a class="btn btn--primary" href="/files/placeholder.pdf" download data-i18n="pubs.download"
+            >Download PDF</a
+          >
+          <a class="btn btn--secondary" href="index.html#publications" data-i18n="pubs.back"
+            >Back to publications</a
+          >
         </div>
       </div>
     </main>
@@ -94,8 +98,8 @@
       </div>
     </footer>
 
-    <script src="translations.js"></script>
-    <script src="main.js"></script>
+    <script src="translations.js?v=3"></script>
+    <script src="main.js?v=3"></script>
     <script>
       (function () {
         var docs = {
