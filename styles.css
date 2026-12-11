@@ -734,15 +734,24 @@ button {
   max-width: 36rem;
   min-height: 3.2em;
   opacity: 0;
+  transform: translate3d(0, 14px, 0);
+  transition:
+    opacity 0.65s cubic-bezier(0.22, 1, 0.36, 1),
+    transform 0.65s cubic-bezier(0.22, 1, 0.36, 1);
 }
 
 .hero .btn-group {
   opacity: 0;
+  transform: translate3d(0, 12px, 0);
+  transition:
+    opacity 0.65s cubic-bezier(0.22, 1, 0.36, 1),
+    transform 0.65s cubic-bezier(0.22, 1, 0.36, 1);
 }
 
 .hero__subtext.is-visible,
 .hero .btn-group.is-visible {
   opacity: 1;
+  transform: none;
 }
 
 .hero__chip {
@@ -778,9 +787,11 @@ button {
   width: 100%;
   height: 100%;
   z-index: 2;
-  opacity: 0.15;
+  opacity: 0.2;
   mix-blend-mode: screen;
   pointer-events: none;
+  clip-path: inset(0 100% 0 0);
+  will-change: clip-path, opacity;
 }
 
 .hero__scanline {
@@ -876,20 +887,22 @@ button {
 .line-mask {
   display: block;
   overflow: hidden;
-  padding-bottom: 0.08em;
+  padding-bottom: 0.12em;
   margin-bottom: -0.08em;
 }
 
 .line-inner {
   display: block;
-  transform: translateY(110%);
   opacity: 0;
+  transform: translate3d(0, 105%, 0);
+  transition:
+    transform 0.85s cubic-bezier(0.22, 1, 0.36, 1),
+    opacity 0.7s cubic-bezier(0.22, 1, 0.36, 1);
 }
 
-.is-masked.is-revealed .line-inner,
-html.rm .line-inner {
-  transform: none;
+.is-masked.is-revealed .line-inner {
   opacity: 1;
+  transform: translate3d(0, 0, 0);
 }
 
 /* --------------------------------------------------------------------------
@@ -1111,8 +1124,8 @@ html.rm .line-inner {
   flex-direction: column;
   min-height: 280px;
   transform-style: preserve-3d;
-  will-change: transform;
   overflow: hidden;
+  transition: transform 0.35s var(--ease);
 }
 
 .product-card__glow {
@@ -2228,9 +2241,11 @@ html.rm .line-inner {
   .hero__marker,
   .hero__hotspot,
   .how-visual,
-  .steps--sticky .step {
+  .steps--sticky .step,
+  .hero__heatmap {
     opacity: 1 !important;
     transform: none !important;
+    clip-path: none !important;
   }
 
   .site-header.is-hidden {
